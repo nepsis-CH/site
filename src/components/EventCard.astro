@@ -25,12 +25,17 @@ const Heading = headingLevel;
 >
   <div class:list={[detailed && event.data.image && 'md:grid md:grid-cols-2']}>
     {
+      /*
+        În cardul detaliat imaginea e de obicei afișul evenimentului: titlul,
+        data și instrucțiunile stau chiar pe el. Îl arătăm întreg, la proporția
+        lui. Decupat ca să umple cutia, pierdea până la o cincime sus și jos.
+      */
       event.data.image && (
         <img
           src={withBase(event.data.image)}
           alt={event.data.imageAlt ?? event.data.title}
           loading="lazy"
-          class:list={['h-full w-full object-cover', detailed ? 'max-h-[34rem]' : 'aspect-[4/3]']}
+          class:list={[detailed ? 'h-auto w-full self-start' : 'aspect-[4/3] h-full w-full object-cover']}
         />
       )
     }

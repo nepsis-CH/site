@@ -45,13 +45,17 @@ const idUrmator = [...intrari]
 // Afișarea merge invers: lunile dinspre decembrie spre ianuarie.
 const inOrdine = [...intrari].sort((a, b) => b.date.getTime() - a.date.getTime());
 
-// Grupare pe luni, păstrând ordinea de afișare.
+// Grupare pe luni, păstrând ordinea de afișare. Cheia include anul, iar o lună
+// din alt an decât cel curent își scrie anul în titlu („ianuarie 2027”), ca să
+// nu se confunde cu ianuarie de anul acesta.
+const anulCurent = now.getUTCFullYear();
 const luni: { nume: string; luna: number; intrari: IntrareCalendar[]; trecuta: boolean }[] = [];
 for (const i of inOrdine) {
-  const luna = i.date.getUTCMonth();
+  const luna = i.date.getUTCFullYear() * 12 + i.date.getUTCMonth();
   let g = luni.at(-1);
   if (!g || g.luna !== luna) {
-    g = { nume: formatMonthLong(i.date, lang), luna, intrari: [], trecuta: true };
+    const nume = i.date.getUTCFullYear() === anulCurent ? formatMonthLong(i.date, lang) : formatMonthYear(i.date, lang);
+    g = { nume, luna, intrari: [], trecuta: true };
     luni.push(g);
   }
   g.intrari.push(i);
