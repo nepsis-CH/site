@@ -9,7 +9,7 @@ lang: de
 translationKey: atelier-decoratiuni-craciun-2026
 ---
 
-Christus wird geboren, verherrlicht Ihn! ✨
+### Christus wird geboren, verherrlicht Ihn! ✨
 
 Willst du bei Nepsis Schweiz freiwillig mitmachen? 🎨
 
@@ -17,7 +17,7 @@ Wir laden dich ein, bei unserem kreativen Weihnachtsprojekt mitzumachen. Wir hab
 
 **Wie funktioniert es?**
 
-1️⃣ Du schreibst uns privat auf WhatsApp oder in unserer Gruppe.  
+1️⃣ Du schreibst uns privat auf WhatsApp, in unserer Gruppe oder per E-Mail an <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
 2️⃣ Wir legen gemeinsam fest, wie viele Stücke du bemalen möchtest.  
 3️⃣ Wir schicken sie dir in die Pfarrei oder nach Hause.  
 4️⃣ Du bemalst sie ganz nach deiner Fantasie, allein, mit Freunden oder mit der Familie.

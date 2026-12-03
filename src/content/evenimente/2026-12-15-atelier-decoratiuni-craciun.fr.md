@@ -9,7 +9,7 @@ lang: fr
 translationKey: atelier-decoratiuni-craciun-2026
 ---
 
-Le Christ naît, glorifiez-Le ! ✨
+### Le Christ naît, glorifiez-Le ! ✨
 
 Tu veux être bénévole chez Nepsis Suisse ? 🎨
 
@@ -17,7 +17,7 @@ Nous t’invitons à rejoindre notre projet créatif de Noël. Nous avons des fi
 
 **Comment ça marche ?**
 
-1️⃣ Tu nous écris en privé sur WhatsApp ou sur notre groupe.  
+1️⃣ Tu nous écris en privé sur WhatsApp, sur notre groupe ou par e-mail, à <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
 2️⃣ Nous décidons ensemble combien de pièces tu veux peindre.  
 3️⃣ Nous te les envoyons à la paroisse ou chez toi.  
 4️⃣ Tu les peins selon ton imagination, seul, avec des amis ou en famille.

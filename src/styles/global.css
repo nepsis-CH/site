@@ -70,6 +70,10 @@ h1, h2, h3, h4 {
 .prose-md > * + * {
   margin-top: 1em;
 }
+/* Un titlu care deschide textul stă lângă ce e deasupra, nu la 2rem de el. */
+.prose-md > :first-child {
+  margin-top: 0;
+}
 .prose-md h2 {
   @apply mt-10 mb-3 text-2xl font-semibold text-brand-900;
 }

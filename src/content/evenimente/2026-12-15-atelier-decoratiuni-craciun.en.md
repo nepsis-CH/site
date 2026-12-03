@@ -9,7 +9,7 @@ lang: en
 translationKey: atelier-decoratiuni-craciun-2026
 ---
 
-Christ is born! Glorify Him! ✨
+### Christ is born! Glorify Him! ✨
 
 Would you like to volunteer with Nepsis Switzerland? 🎨
 
@@ -17,7 +17,7 @@ We invite you to join our creative Christmas project. We have plaster figurines 
 
 **How does it work?**
 
-1️⃣ You message us privately on WhatsApp or in our group.  
+1️⃣ You message us privately on WhatsApp, in our group or by email at <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
 2️⃣ Together we agree how many pieces you would like to paint.  
 3️⃣ We send them to your parish or to your home.  
 4️⃣ You paint them however you like, on your own, with friends or with your family.
