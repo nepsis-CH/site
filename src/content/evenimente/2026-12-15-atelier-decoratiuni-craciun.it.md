@@ -17,7 +17,7 @@ Ti invitiamo a unirti al nostro progetto creativo di Natale. Abbiamo statuine in
 
 **Come funziona?**
 
-1️⃣ Ci scrivi in privato su WhatsApp, nel nostro gruppo o via e-mail a <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
+1️⃣ Ci scrivi un’e-mail a <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
 2️⃣ Decidiamo insieme quanti pezzi vuoi dipingere.  
 3️⃣ Te li mandiamo in parrocchia o a casa.  
 4️⃣ Li dipingi secondo la tua fantasia, da solo, con gli amici o con la famiglia.

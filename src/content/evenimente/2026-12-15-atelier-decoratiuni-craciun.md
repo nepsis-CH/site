@@ -17,7 +17,7 @@ Te invităm să te alături proiectului nostru creativ de Crăciun. Avem figurin
 
 **Cum funcționează?**
 
-1️⃣ Ne scrii în privat pe WhatsApp, pe grupul nostru sau pe e-mail, la <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
+1️⃣ Ne scrii un e-mail la <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
 2️⃣ Stabilim împreună câte piese vrei să pictezi.  
 3️⃣ Ți le trimitem la parohie sau acasă.  
 4️⃣ Le pictezi după propria imaginație, singur, cu prietenii sau cu familia.
