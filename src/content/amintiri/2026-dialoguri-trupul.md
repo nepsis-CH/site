@@ -9,9 +9,9 @@ lang: ro
 translationKey: amintire-2026-dialoguri-trupul
 ---
 
-Luni, 9 noiembrie 2026, Nepsis Elveția s-a alăturat tinerilor din Nepsis Franța la prima întâlnire din seria de dialoguri „Trupul” cu Părintele Marc-Antoine Costa de Beauregard.
+Luni, 9 noiembrie 2026, cu binecuvântarea și la invitația Înaltpreasfințitului Părinte Mitropolit Iosif, Nepsis Elveția s-a alăturat tinerilor din Nepsis Franța la prima întâlnire din seria de dialoguri „Trupul” cu Părintele Marc-Antoine Costa de Beauregard.
 
-Am pornit pe acest drum la invitația și cu binecuvântarea Înaltpreasfințitului Părinte Mitropolit Iosif. Seria este un parcurs de întâlniri lunare despre trup și despre înțelegerea persoanei umane în lumina credinței ortodoxe.
+Seria este un parcurs de întâlniri lunare despre trup și despre înțelegerea persoanei umane în lumina credinței ortodoxe.
 
 Prima întâlnire, cu tema „Dimensiunile omului”, a avut loc la Parohia Ortodoxă Saint-Germain-et-Saint-Cloud din Louveciennes, lângă Paris. Tinerii din Elveția au participat online, pe Zoom.
 

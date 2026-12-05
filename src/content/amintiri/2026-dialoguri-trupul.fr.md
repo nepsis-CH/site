@@ -9,9 +9,9 @@ lang: fr
 translationKey: amintire-2026-dialoguri-trupul
 ---
 
-Le lundi 9 novembre 2026, Nepsis Suisse a rejoint les jeunes de Nepsis France pour la première rencontre de la série de dialogues « Le Corps » avec le père Marc-Antoine Costa de Beauregard.
+Le lundi 9 novembre 2026, avec la bénédiction et à l’invitation de Son Éminence le Métropolite Joseph, Nepsis Suisse a rejoint les jeunes de Nepsis France pour la première rencontre de la série de dialogues « Le Corps » avec le père Marc-Antoine Costa de Beauregard.
 
-Nous nous sommes engagés sur ce chemin à l’invitation et avec la bénédiction de Son Éminence le Métropolite Joseph. La série est un parcours de rencontres mensuelles sur le corps et sur la compréhension de la personne humaine à la lumière de la foi orthodoxe.
+La série est un parcours de rencontres mensuelles sur le corps et sur la compréhension de la personne humaine à la lumière de la foi orthodoxe.
 
 La première rencontre, sur le thème « Les dimensions de l’homme », a eu lieu à la paroisse orthodoxe Saint-Germain-et-Saint-Cloud, à Louveciennes, près de Paris. Les jeunes de Suisse y ont participé en ligne, sur Zoom.
 

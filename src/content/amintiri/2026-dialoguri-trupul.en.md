@@ -9,9 +9,9 @@ lang: en
 translationKey: amintire-2026-dialoguri-trupul
 ---
 
-On Monday 9 November 2026, Nepsis Switzerland joined the young people of Nepsis France for the first meeting of “The Body”, a series of dialogues with Father Marc-Antoine Costa de Beauregard.
+On Monday 9 November 2026, with the blessing and at the invitation of His Eminence Metropolitan Joseph, Nepsis Switzerland joined the young people of Nepsis France for the first meeting of “The Body”, a series of dialogues with Father Marc-Antoine Costa de Beauregard.
 
-We set out on this path at the invitation and with the blessing of His Eminence Metropolitan Joseph. The series consists of monthly meetings on the body and on understanding the human person in the light of the Orthodox faith.
+The series consists of monthly meetings on the body and on understanding the human person in the light of the Orthodox faith.
 
 The first meeting, on “The dimensions of the human person”, took place at the Orthodox parish of Saint-Germain-et-Saint-Cloud in Louveciennes, near Paris. The young people from Switzerland took part online, on Zoom.
 

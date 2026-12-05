@@ -2,11 +2,13 @@
 title: "Gesprächsreihe „Der Leib“, zweites Treffen: „Das Geschlechtsleben: Versuchungen und Freiheiten“"
 date: 2026-12-07
 location: "Rumänisch-orthodoxe Kathedrale der Heiligen Erzengel, Paris, und online"
+image: /img/2026-serie-dialoguri-2-fr.webp
+imageAlt: "Französisches Plakat des zweiten Treffens der Reihe „Der Leib“: mit dem Segen von Metropolit Joseph, mit Vater Marc-Antoine Costa de Beauregard, Montag, 7. Dezember, um 19 Uhr, „Das Geschlechtsleben: Versuchungen und Freiheiten“. In der Mitte die Ikone der Erschaffung Evas aus der Rippe Adams."
 lang: de
 translationKey: dialoguri-trupul-intalnirea-2-2026
 ---
 
-Mit dem Segen Seiner Eminenz Metropolit Joseph setzen wir den Weg fort, den wir im November mit „Die Dimensionen des Menschen“ begonnen haben.
+Mit dem Segen und auf Einladung Seiner Eminenz Metropolit Joseph schliessen auch wir von Nepsis Schweiz uns den jungen Menschen von Nepsis Frankreich an und setzen den Weg fort, den wir im November mit „Die Dimensionen des Menschen“ begonnen haben.
 
 **Am Montag, 7. Dezember 2026, um 19 Uhr** treffen wir uns mit Vater Marc-Antoine Costa de Beauregard zum zweiten Nepsis-Treffen der Reihe „Der Leib“: **„Das Geschlechtsleben: Versuchungen und Freiheiten“**.
 

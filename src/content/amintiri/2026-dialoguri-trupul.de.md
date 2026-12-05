@@ -9,9 +9,9 @@ lang: de
 translationKey: amintire-2026-dialoguri-trupul
 ---
 
-Am Montag, 9. November 2026, hat sich Nepsis Schweiz den jungen Menschen von Nepsis Frankreich beim ersten Treffen der Gesprächsreihe „Der Leib“ mit Vater Marc-Antoine Costa de Beauregard angeschlossen.
+Am Montag, 9. November 2026, hat sich Nepsis Schweiz mit dem Segen und auf Einladung Seiner Eminenz Metropolit Joseph den jungen Menschen von Nepsis Frankreich angeschlossen und am ersten Treffen der Gesprächsreihe „Der Leib“ mit Vater Marc-Antoine Costa de Beauregard teilgenommen.
 
-Wir haben diesen Weg auf Einladung und mit dem Segen Seiner Eminenz Metropolit Joseph begonnen. Die Reihe umfasst monatliche Treffen über den Leib und über das Verständnis der menschlichen Person im Licht des orthodoxen Glaubens.
+Die Reihe umfasst monatliche Treffen über den Leib und über das Verständnis der menschlichen Person im Licht des orthodoxen Glaubens.
 
 Das erste Treffen zum Thema „Die Dimensionen des Menschen“ fand in der orthodoxen Pfarrei Saint-Germain-et-Saint-Cloud in Louveciennes bei Paris statt. Die Jugendlichen aus der Schweiz waren online auf Zoom dabei.
 

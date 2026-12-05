@@ -2,11 +2,13 @@
 title: "Serie «Il Corpo», secondo incontro: «La vita sessuale: tentazioni e libertà»"
 date: 2026-12-07
 location: "Cattedrale ortodossa romena dei Santi Arcangeli, Parigi, e online"
+image: /img/2026-serie-dialoguri-2-fr.webp
+imageAlt: "Locandina in francese del secondo incontro della serie «Il Corpo»: con la benedizione del Metropolita Joseph, con padre Marc-Antoine Costa de Beauregard, lunedì 7 dicembre alle 19:00, «La vita sessuale: tentazioni e libertà». Al centro, l’icona della creazione di Eva dalla costola di Adamo."
 lang: it
 translationKey: dialoguri-trupul-intalnirea-2-2026
 ---
 
-Con la benedizione di Sua Eminenza il Metropolita Joseph, proseguiamo il cammino iniziato a novembre con «Le dimensioni dell’uomo».
+Con la benedizione e su invito di Sua Eminenza il Metropolita Joseph, anche noi di Nepsis Svizzera ci uniamo ai giovani di Nepsis Francia e proseguiamo il cammino iniziato a novembre con «Le dimensioni dell’uomo».
 
 **Lunedì 7 dicembre 2026, alle 19:00**, ci ritroviamo con padre Marc-Antoine Costa de Beauregard per il secondo incontro Nepsis della serie «Il Corpo»: **«La vita sessuale: tentazioni e libertà»**.
 

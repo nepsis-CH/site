@@ -2,11 +2,13 @@
 title: "“The Body” series, second meeting: “Sexual life: temptations and freedoms”"
 date: 2026-12-07
 location: "Romanian Orthodox Cathedral of the Holy Archangels, Paris, and online"
+image: /img/2026-serie-dialoguri-2-fr.webp
+imageAlt: "French poster for the second meeting of “The Body” series: with the blessing of Metropolitan Joseph, with Father Marc-Antoine Costa de Beauregard, Monday 7 December at 7 pm, “Sexual life: temptations and freedoms”. In the centre, the icon of the creation of Eve from Adam’s rib."
 lang: en
 translationKey: dialoguri-trupul-intalnirea-2-2026
 ---
 
-With the blessing of His Eminence Metropolitan Joseph, we continue the journey we began in November with “The dimensions of the human person”.
+With the blessing and at the invitation of His Eminence Metropolitan Joseph, we too, at Nepsis Switzerland, join the young people of Nepsis France and continue the journey we began in November with “The dimensions of the human person”.
 
 **On Monday 7 December 2026, at 7 pm**, we meet Father Marc-Antoine Costa de Beauregard for the second Nepsis meeting of “The Body” series: **“Sexual life: temptations and freedoms”**.
 
