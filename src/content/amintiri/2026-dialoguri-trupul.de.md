@@ -17,4 +17,4 @@ Das erste Treffen zum Thema „Die Dimensionen des Menschen“ fand in der ortho
 
 Dieses erste Gespräch hat die Grundlage für ein gemeinsames Verständnis gelegt. Darauf bauen die folgenden Treffen auf, die genauere Fragen zum Leib, zur Freiheit, zur Sexualität, zur Beziehung zum anderen und zur Selbstliebe aufgreifen.
 
-Den ersten Teil der Aufnahme des Treffens findest du [auf dem YouTube-Kanal von Nepsis Frankreich](https://youtu.be/PHMQs5Uoa08).
+Die Aufnahme des Treffens findest du auf dem YouTube-Kanal von Nepsis Frankreich: [erster Teil](https://youtu.be/PHMQs5Uoa08) und [zweiter Teil](https://youtu.be/jDYvSn0lCI8).

@@ -17,4 +17,4 @@ The first meeting, on “The dimensions of the human person”, took place at th
 
 This first discussion laid the foundations for a shared understanding. The meetings that follow build on it, taking up more specific questions about the body, freedom, sexuality, the relationship with others and self-love.
 
-The first part of the recording of the meeting is available [on the Nepsis France YouTube channel](https://youtu.be/PHMQs5Uoa08).
+The recording of the meeting is available on the Nepsis France YouTube channel: [part one](https://youtu.be/PHMQs5Uoa08) and [part two](https://youtu.be/jDYvSn0lCI8).

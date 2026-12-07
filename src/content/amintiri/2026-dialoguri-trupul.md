@@ -17,4 +17,4 @@ Prima întâlnire, cu tema „Dimensiunile omului”, a avut loc la Parohia Orto
 
 Această primă discuție a pus bazele unei înțelegeri comune. Pe aceste baze se sprijină întâlnirile următoare, care abordează întrebări mai specifice despre trup, libertate, sexualitate, relația cu celălalt și iubirea de sine.
 
-Prima parte a înregistrării întâlnirii se poate urmări [pe canalul YouTube al Nepsis Franța](https://youtu.be/PHMQs5Uoa08).
+Înregistrarea întâlnirii se poate urmări pe canalul YouTube al Nepsis Franța: [partea întâi](https://youtu.be/PHMQs5Uoa08) și [partea a doua](https://youtu.be/jDYvSn0lCI8).

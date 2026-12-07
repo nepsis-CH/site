@@ -17,4 +17,4 @@ La première rencontre, sur le thème « Les dimensions de l’homme », a eu li
 
 Cette première discussion a posé les bases d’une compréhension commune. Les rencontres suivantes s’appuient sur ces bases pour aborder des questions plus précises sur le corps, la liberté, la sexualité, la relation à l’autre et l’amour de soi.
 
-La première partie de l’enregistrement de la rencontre est disponible [sur la chaîne YouTube de Nepsis France](https://youtu.be/PHMQs5Uoa08).
+L’enregistrement de la rencontre est disponible sur la chaîne YouTube de Nepsis France : [première partie](https://youtu.be/PHMQs5Uoa08) et [deuxième partie](https://youtu.be/jDYvSn0lCI8).

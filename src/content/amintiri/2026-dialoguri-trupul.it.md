@@ -17,4 +17,4 @@ Il primo incontro, sul tema «Le dimensioni dell’uomo», si è svolto nella pa
 
 Questo primo dialogo ha posto le basi di una comprensione comune. Su queste basi poggiano gli incontri successivi, che affrontano domande più precise sul corpo, sulla libertà, sulla sessualità, sul rapporto con l’altro e sull’amore di sé.
 
-La prima parte della registrazione dell’incontro è disponibile [sul canale YouTube di Nepsis Francia](https://youtu.be/PHMQs5Uoa08).
+La registrazione dell’incontro è disponibile sul canale YouTube di Nepsis Francia: [prima parte](https://youtu.be/PHMQs5Uoa08) e [seconda parte](https://youtu.be/jDYvSn0lCI8).
