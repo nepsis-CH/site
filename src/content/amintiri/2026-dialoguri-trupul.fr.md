@@ -16,3 +16,5 @@ La série est un parcours de rencontres mensuelles sur le corps et sur la compr�
 La première rencontre, sur le thème « Les dimensions de l’homme », a eu lieu à la paroisse orthodoxe Saint-Germain-et-Saint-Cloud, à Louveciennes, près de Paris. Les jeunes de Suisse y ont participé en ligne, sur Zoom.
 
 Cette première discussion a posé les bases d’une compréhension commune. Les rencontres suivantes s’appuient sur ces bases pour aborder des questions plus précises sur le corps, la liberté, la sexualité, la relation à l’autre et l’amour de soi.
+
+La première partie de l’enregistrement de la rencontre est disponible [sur la chaîne YouTube de Nepsis France](https://youtu.be/PHMQs5Uoa08).

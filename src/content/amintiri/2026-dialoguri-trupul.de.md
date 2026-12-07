@@ -16,3 +16,5 @@ Die Reihe umfasst monatliche Treffen über den Leib und über das Verständnis d
 Das erste Treffen zum Thema „Die Dimensionen des Menschen“ fand in der orthodoxen Pfarrei Saint-Germain-et-Saint-Cloud in Louveciennes bei Paris statt. Die Jugendlichen aus der Schweiz waren online auf Zoom dabei.
 
 Dieses erste Gespräch hat die Grundlage für ein gemeinsames Verständnis gelegt. Darauf bauen die folgenden Treffen auf, die genauere Fragen zum Leib, zur Freiheit, zur Sexualität, zur Beziehung zum anderen und zur Selbstliebe aufgreifen.
+
+Den ersten Teil der Aufnahme des Treffens findest du [auf dem YouTube-Kanal von Nepsis Frankreich](https://youtu.be/PHMQs5Uoa08).

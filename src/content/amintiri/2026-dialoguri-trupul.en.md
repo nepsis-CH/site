@@ -16,3 +16,5 @@ The series consists of monthly meetings on the body and on understanding the hum
 The first meeting, on “The dimensions of the human person”, took place at the Orthodox parish of Saint-Germain-et-Saint-Cloud in Louveciennes, near Paris. The young people from Switzerland took part online, on Zoom.
 
 This first discussion laid the foundations for a shared understanding. The meetings that follow build on it, taking up more specific questions about the body, freedom, sexuality, the relationship with others and self-love.
+
+The first part of the recording of the meeting is available [on the Nepsis France YouTube channel](https://youtu.be/PHMQs5Uoa08).

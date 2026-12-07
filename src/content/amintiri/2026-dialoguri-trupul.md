@@ -16,3 +16,5 @@ Seria este un parcurs de întâlniri lunare despre trup și despre înțelegerea
 Prima întâlnire, cu tema „Dimensiunile omului”, a avut loc la Parohia Ortodoxă Saint-Germain-et-Saint-Cloud din Louveciennes, lângă Paris. Tinerii din Elveția au participat online, pe Zoom.
 
 Această primă discuție a pus bazele unei înțelegeri comune. Pe aceste baze se sprijină întâlnirile următoare, care abordează întrebări mai specifice despre trup, libertate, sexualitate, relația cu celălalt și iubirea de sine.
+
+Prima parte a înregistrării întâlnirii se poate urmări [pe canalul YouTube al Nepsis Franța](https://youtu.be/PHMQs5Uoa08).
