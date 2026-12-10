@@ -2,6 +2,7 @@
 title: "Acquista una decorazione di Natale"
 date: 2026-12-10
 endDate: 2026-12-20
+ongoingTitle: "Mercatino di decorazioni natalizie"
 location: "Consegna per posta, a casa tua"
 image: /img/2026-decoratiuni-craciun-en.webp
 imageAlt: "Locandina della vendita, in inglese: un albero di Natale con decorazioni dipinte a mano dai giovani di Nepsis Svizzera. Piccole 7 CHF, grandi 10 CHF. Fatte a mano in Svizzera."

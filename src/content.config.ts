@@ -17,6 +17,8 @@ const evenimente = defineCollection({
       și `endDate` evenimentul stă la „Se desfășoară acum”, apoi dispare singur.
     */
     endDate: z.coerce.date().optional(),
+    // Titlul secțiunii cât ține evenimentul, în locul lui „Se Desfășoară Acum”.
+    ongoingTitle: z.string().optional(),
     /*
       Pune `false` când se știe doar luna, nu și ziua: data rămâne folosită la
       sortare, dar se afișează „noiembrie 2026”, nu o zi anume, aleasă de noi.

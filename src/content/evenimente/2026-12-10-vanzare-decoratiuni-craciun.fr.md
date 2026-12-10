@@ -2,6 +2,7 @@
 title: "Achète une décoration de Noël"
 date: 2026-12-10
 endDate: 2026-12-20
+ongoingTitle: "Marché de Décorations de Noël"
 location: "Livraison par la poste, chez toi"
 image: /img/2026-decoratiuni-craciun-en.webp
 imageAlt: "Affiche de la vente, en anglais : un sapin orné de décorations peintes à la main par les jeunes de Nepsis Suisse. Petites 7 CHF, grandes 10 CHF. Fait main en Suisse."

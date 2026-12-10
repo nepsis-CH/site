@@ -18,6 +18,8 @@ const t = useTranslations(lang);
 // Împărțirea se face automat la fiecare build, după data evenimentului.
 const toate = await getEvents(lang);
 const { ongoing, upcoming } = splitEvents(toate);
+// Un singur eveniment în desfășurare își poate da secțiunii numele lui.
+const titluAcum = (ongoing.length === 1 && ongoing[0]!.data.ongoingTitle) || t('activities.ongoing');
 // Prima secțiune de pe pagină poartă h1, oricare ar fi ea azi.
 const TitluUrmator = ongoing.length > 0 ? 'h2' : 'h1';
 
@@ -66,7 +68,7 @@ const ancore = new Set([...ongoing, ...upcoming.slice(0, 1)].map((e) => e.data.t
       ongoing.length > 0 && (
         <section class="mb-14" aria-labelledby="acum">
           <h1 id="acum" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
-            {t('activities.ongoing')}
+            {titluAcum}
           </h1>
           <div class="mt-6 space-y-6">
             {ongoing.map((event) => (

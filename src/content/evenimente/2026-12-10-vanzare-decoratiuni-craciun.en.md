@@ -2,6 +2,7 @@
 title: "Buy a Christmas decoration"
 date: 2026-12-10
 endDate: 2026-12-20
+ongoingTitle: "Christmas Decorations Fair"
 location: "Delivered by post to your home"
 image: /img/2026-decoratiuni-craciun-en.webp
 imageAlt: "Sale poster: a Christmas tree hung with decorations hand-painted by the young people of Nepsis Switzerland. Small 7 CHF, large 10 CHF. Handmade in Switzerland."

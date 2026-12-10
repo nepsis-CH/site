@@ -16,6 +16,8 @@ const lang = localeFromParam(Astro.params.lang);
 const t = useTranslations(lang);
 
 const { ongoing, upcoming } = splitEvents(await getEvents(lang));
+// Un singur eveniment în desfășurare își poate da secțiunii numele lui.
+const titluAcum = (ongoing.length === 1 && ongoing[0]!.data.ongoingTitle) || t('activities.ongoing');
 
 const { Content: Despre } = await getPage('despre', lang);
 
@@ -131,7 +133,7 @@ const activitati = [
     ongoing.length > 0 && (
       <section class="mx-auto max-w-4xl px-4 pt-12 text-center sm:pt-16" aria-labelledby="in-desfasurare">
         <h2 id="in-desfasurare" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
-          {t('activities.ongoing')}
+          {titluAcum}
         </h2>
         <div class="mt-6 space-y-6 text-left">
           {ongoing.map((event) => (

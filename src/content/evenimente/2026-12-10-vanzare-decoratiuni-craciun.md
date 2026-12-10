@@ -2,6 +2,7 @@
 title: "Cumpără o decorațiune de Crăciun"
 date: 2026-12-10
 endDate: 2026-12-20
+ongoingTitle: "Târg de Decorațiuni de Crăciun"
 location: "Livrare prin poștă, la tine acasă"
 image: /img/2026-decoratiuni-craciun-ro.webp
 imageAlt: "Afișul vânzării: brad împodobit cu decorațiuni pictate manual de tinerii Nepsis Elveția. Mici 7 CHF, mari 10 CHF. Handmade în Elveția."

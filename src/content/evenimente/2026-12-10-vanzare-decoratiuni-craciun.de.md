@@ -2,6 +2,7 @@
 title: "Kauf unseren Weihnachtsschmuck"
 date: 2026-12-10
 endDate: 2026-12-20
+ongoingTitle: "Markt für Weihnachtsschmuck"
 location: "Lieferung per Post, zu dir nach Hause"
 image: /img/2026-decoratiuni-craciun-en.webp
 imageAlt: "Plakat des Verkaufs, auf Englisch: ein Weihnachtsbaum mit Schmuck, den die jungen Menschen von Nepsis Schweiz von Hand bemalt haben. Klein 7 CHF, gross 10 CHF. Handgemacht in der Schweiz."
