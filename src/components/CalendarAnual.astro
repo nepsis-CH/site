@@ -2,6 +2,7 @@
 import {
   type Locale,
   formatDate,
+  formatDateRange,
   formatDay,
   formatMonthLong,
   formatMonthShort,
@@ -32,7 +33,9 @@ const { intrari, lang, now = new Date(), anchors = new Set<string>() } = Astro.p
 const t = useTranslations(lang);
 
 const azi = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
-const eTrecut = (i: IntrareCalendar) => i.date.getTime() < azi;
+// Ce ține mai multe zile trece abia după ultima lor zi.
+const eTrecut = (i: IntrareCalendar) => (i.endDate ?? i.date).getTime() < azi;
+const eInCurs = (i: IntrareCalendar) => Boolean(i.endDate) && i.date.getTime() <= azi && !eTrecut(i);
 
 /*
   „Următorul” înseamnă cel mai apropiat eveniment din viitor, deci se caută
@@ -40,7 +43,7 @@ const eTrecut = (i: IntrareCalendar) => i.date.getTime() < azi;
 */
 const idUrmator = [...intrari]
   .sort((a, b) => a.date.getTime() - b.date.getTime())
-  .find((i) => !eTrecut(i))?.cheie;
+  .find((i) => !eTrecut(i) && !eInCurs(i))?.cheie;
 
 // Afișarea merge invers: lunile dinspre decembrie spre ianuarie.
 const inOrdine = [...intrari].sort((a, b) => b.date.getTime() - a.date.getTime());
@@ -99,6 +102,7 @@ for (const i of inOrdine) {
               const ancora = intrare.href?.startsWith('#');
               const areLink = intrare.href && (!ancora || anchors.has(intrare.cheie));
               const urmator = intrare.cheie === idUrmator;
+              const inCurs = eInCurs(intrare);
               const Rand = areLink ? 'a' : 'div';
               return (
                 <li class:list={[trecut && 'calendar-trecut opacity-60 transition-opacity hover:opacity-100']}>
@@ -106,7 +110,7 @@ for (const i of inOrdine) {
                     href={areLink ? intrare.href : undefined}
                     class:list={[
                       'flex items-center gap-4 rounded-xl border bg-white p-3 shadow-sm sm:p-4',
-                      urmator ? 'border-brand-300 ring-1 ring-brand-200' : 'border-stone-200',
+                      urmator || inCurs ? 'border-brand-300 ring-1 ring-brand-200' : 'border-stone-200',
                       areLink && 'transition-colors hover:border-brand-400',
                     ]}
                   >
@@ -135,8 +139,18 @@ for (const i of inOrdine) {
                       </span>
                       {/* Data completă rămâne citibilă de cititoarele de ecran */}
                       <span class="sr-only">
-                        {intrare.showDay ? formatDate(intrare.date, lang) : formatMonthYear(intrare.date, lang)}
+                        {intrare.endDate
+                          ? formatDateRange(intrare.date, intrare.endDate, lang)
+                          : intrare.showDay
+                            ? formatDate(intrare.date, lang)
+                            : formatMonthYear(intrare.date, lang)}
                       </span>
+                      {/* Plăcuța poartă doar prima zi, așa că intervalul se scrie întreg aici. */}
+                      {intrare.endDate && (
+                        <span class="mt-0.5 block text-sm text-stone-500" aria-hidden="true">
+                          {formatDateRange(intrare.date, intrare.endDate, lang)}
+                        </span>
+                      )}
                       {intrare.location && (
                         <span class="mt-0.5 block truncate text-sm text-stone-500">{intrare.location}</span>
                       )}
@@ -144,14 +158,18 @@ for (const i of inOrdine) {
                     <span
                       class:list={[
                         'shrink-0 rounded-full px-2.5 py-1 text-xs font-semibold whitespace-nowrap',
-                        urmator
+                        inCurs
+                          ? 'bg-brand-700 text-white'
+                          : urmator
                           ? 'bg-brand-100 text-brand-800'
                           : trecut
                             ? 'bg-stone-100 text-stone-500'
                             : 'bg-brand-50 text-brand-700',
                       ]}
                     >
-                      {urmator
+                      {inCurs
+                        ? t('activities.statusOngoing')
+                        : urmator
                         ? t('activities.statusNext')
                         : trecut
                           ? t('activities.statusPast')

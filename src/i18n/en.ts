@@ -39,6 +39,7 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'activities.description':
     'The Nepsis Switzerland events calendar: upcoming events and the archive of past ones.',
   'activities.intro': 'We warmly look forward to seeing you at our upcoming events.',
+  'activities.ongoing': 'Happening Now',
   'activities.upcoming': 'Next Event',
   'activities.past': 'Recent Events',
   'activities.noUpcoming':
@@ -175,6 +176,7 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'activities.calendarNote': 'The calendar fills up as the year goes on.',
   'activities.statusUpcoming': 'Upcoming',
   'activities.statusPast': 'Took place',
+  'activities.statusOngoing': 'On now',
   'activities.statusNext': 'Next',
   'gallery.title': 'Photo gallery',
   'gallery.description':

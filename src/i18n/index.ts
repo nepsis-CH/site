@@ -105,6 +105,16 @@ export function formatDate(date: Date, locale: Locale): string {
   }).format(date);
 }
 
+/** Un interval de zile (ex. „10–20 decembrie 2026”). */
+export function formatDateRange(start: Date, end: Date, locale: Locale): string {
+  return new Intl.DateTimeFormat(dateLocales[locale], {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).formatRange(start, end);
+}
+
 /** Ziua din lună, ca număr (pentru blocul de dată din calendar). */
 export function formatDay(date: Date, locale: Locale): string {
   return new Intl.DateTimeFormat(dateLocales[locale], { day: 'numeric', timeZone: 'UTC' }).format(date);

@@ -15,7 +15,7 @@ export function getStaticPaths() {
 const lang = localeFromParam(Astro.params.lang);
 const t = useTranslations(lang);
 
-const { upcoming } = splitEvents(await getEvents(lang));
+const { ongoing, upcoming } = splitEvents(await getEvents(lang));
 
 const { Content: Despre } = await getPage('despre', lang);
 
@@ -125,6 +125,22 @@ const activitati = [
       />
     </div>
   </section>
+
+  <!-- Ce se desfășoară chiar acum, cât timp se desfășoară -->
+  {
+    ongoing.length > 0 && (
+      <section class="mx-auto max-w-4xl px-4 pt-12 text-center sm:pt-16" aria-labelledby="in-desfasurare">
+        <h2 id="in-desfasurare" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
+          {t('activities.ongoing')}
+        </h2>
+        <div class="mt-6 space-y-6 text-left">
+          {ongoing.map((event) => (
+            <EventCard event={event} lang={lang} detailed headingLevel="h3" />
+          ))}
+        </div>
+      </section>
+    )
+  }
 
   <!-- Următorul eveniment, prezentat central -->
   <section class="mx-auto max-w-4xl px-4 py-12 text-center sm:py-16" aria-labelledby="eveniment-evidentiat">

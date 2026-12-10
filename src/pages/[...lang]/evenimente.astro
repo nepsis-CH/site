@@ -17,7 +17,9 @@ const t = useTranslations(lang);
 
 // Împărțirea se face automat la fiecare build, după data evenimentului.
 const toate = await getEvents(lang);
-const { upcoming } = splitEvents(toate);
+const { ongoing, upcoming } = splitEvents(toate);
+// Prima secțiune de pe pagină poartă h1, oricare ar fi ea azi.
+const TitluUrmator = ongoing.length > 0 ? 'h2' : 'h1';
 
 /*
   „Evenimente recente” arată ce s-a întâmplat ultima dată, iar asta se citește
@@ -45,11 +47,11 @@ const intrariAnulUrmator = await getYearCalendar(lang, anul + 1, linkAmintire);
 const intrariCalendar = [...intrariAnulAcesta, ...intrariAnulUrmator];
 const titluAni = intrariAnulUrmator.length > 0 ? `${anul} – ${anul + 1}` : String(anul);
 /*
-  Ancore doar pentru evenimentul care chiar are card pe pagină. Secțiunea de sus
-  arată unul singur, deci rândurile celorlalte evenimente viitoare din calendar
+  Ancore doar pentru evenimentele care chiar au card pe pagină: cele în
+  desfășurare și cel care urmează, unul singur. Altfel, rândurile celorlalte evenimente viitoare din calendar
   ar fi trimis către ancore inexistente — linkuri care nu fac nimic la click.
 */
-const ancore = new Set(upcoming[0] ? [upcoming[0].data.translationKey] : []);
+const ancore = new Set([...ongoing, ...upcoming.slice(0, 1)].map((e) => e.data.translationKey));
 ---
 
 <Base lang={lang} title={`${t('activities.title')} · ${t('site.name')}`} description={t('activities.description')}>
@@ -60,10 +62,24 @@ const ancore = new Set(upcoming[0] ? [upcoming[0].data.translationKey] : []);
       trebuie să păstreze un titlu de nivel întâi pentru cititoarele de ecran
       și pentru indexare, iar numele rubricii rămâne în <title>.
     -->
+    {
+      ongoing.length > 0 && (
+        <section class="mb-14" aria-labelledby="acum">
+          <h1 id="acum" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
+            {t('activities.ongoing')}
+          </h1>
+          <div class="mt-6 space-y-6">
+            {ongoing.map((event) => (
+              <EventCard event={event} lang={lang} detailed headingLevel="h2" />
+            ))}
+          </div>
+        </section>
+      )
+    }
     <section aria-labelledby="urmeaza">
-      <h1 id="urmeaza" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
+      <TitluUrmator id="urmeaza" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
         {t('activities.upcoming')}
-      </h1>
+      </TitluUrmator>
       {
         upcoming.length === 0 ? (
           <p class="mt-4 max-w-prose rounded-lg border border-brand-100 bg-brand-50 p-5 text-stone-700">

@@ -40,17 +40,23 @@ export async function getEvents(locale: Locale): Promise<CollectionEntry<'evenim
 
 /**
  * Împarte evenimentele automat: cele de azi încolo la „Urmează” (crescător),
- * restul la „Trecute” (descrescător). Nimeni nu mută nimic manual.
+ * restul la „Trecute” (descrescător). Cele cu `endDate` care au început și nu
+ * s-au încheiat stau separat, la „Se desfășoară acum”, ca o vânzare de zece zile
+ * să nu ascundă evenimentul care urmează. Nimeni nu mută nimic manual.
  */
 export function splitEvents(events: CollectionEntry<'evenimente'>[], now = new Date()) {
   const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
+  const sfarsit = (e: CollectionEntry<'evenimente'>) => (e.data.endDate ?? e.data.date).getTime();
+  const ongoing = events
+    .filter((e) => e.data.endDate && e.data.date.getTime() <= today.getTime() && sfarsit(e) >= today.getTime())
+    .sort((a, b) => sfarsit(a) - sfarsit(b));
   const upcoming = events
-    .filter((e) => e.data.date.getTime() >= today.getTime())
+    .filter((e) => e.data.date.getTime() >= today.getTime() && !ongoing.includes(e))
     .sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
   const past = events
-    .filter((e) => e.data.date.getTime() < today.getTime())
+    .filter((e) => sfarsit(e) < today.getTime())
     .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
-  return { upcoming, past };
+  return { ongoing, upcoming, past };
 }
 
 export type MemoryWithSlug = {
@@ -128,6 +134,8 @@ export function rezumatText(body: string | undefined, limita = 220): string {
 /** O intrare din calendarul anual: fie un eveniment anunțat, fie o amintire. */
 export type IntrareCalendar = {
   date: Date;
+  /** Ultima zi, la evenimentele de mai multe zile. */
+  endDate?: Date;
   title: string;
   /** `false` când se știe doar luna: data servește atunci numai la ordonare. */
   showDay: boolean;
@@ -166,6 +174,7 @@ export async function getYearCalendar(
   for (const e of evenimente) {
     dupaZi.set(zi(e.data.date), {
       date: e.data.date,
+      endDate: e.data.endDate,
       title: e.data.title,
       showDay: e.data.showDay,
       location: e.data.location,

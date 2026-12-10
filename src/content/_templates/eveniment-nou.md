@@ -12,6 +12,10 @@ title: "Titlul evenimentului"
 # Data în formatul AN-LUNĂ-ZI:
 date: 2026-05-17
 
+# Ultima zi, doar dacă ține mai multe zile (atunci scoate „# ” din fața lui endDate).
+# Între cele două date apare singur la „Se Desfășoară Acum”:
+# endDate: 2026-05-20
+
 # Locația (opțional — șterge linia dacă nu e cazul):
 location: "Parohia Ortodoxă Română, Lausanne"
 

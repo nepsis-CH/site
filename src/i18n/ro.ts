@@ -37,6 +37,7 @@ export default {
   'activities.description':
     'Calendarul evenimentelor Nepsis Elveția: evenimente viitoare și arhiva celor trecute.',
   'activities.intro': 'Vă așteptăm cu drag la următoarele noastre evenimente.',
+  'activities.ongoing': 'Se Desfășoară Acum',
   'activities.upcoming': 'Următorul Eveniment',
   'activities.past': 'Evenimente Recente',
   'activities.noUpcoming':
@@ -170,6 +171,7 @@ export default {
   'activities.calendarNote': 'Calendarul se completează pe parcursul anului.',
   'activities.statusUpcoming': 'Urmează',
   'activities.statusPast': 'A avut loc',
+  'activities.statusOngoing': 'Acum',
   'activities.statusNext': 'Următorul',
   'gallery.title': 'Galerie foto',
   'gallery.description':

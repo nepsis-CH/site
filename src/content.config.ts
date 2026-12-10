@@ -13,6 +13,11 @@ const evenimente = defineCollection({
     title: z.string(),
     date: z.coerce.date(),
     /*
+      Ultima zi, pentru ce ține mai multe zile (o vânzare, o tabără). Între `date`
+      și `endDate` evenimentul stă la „Se desfășoară acum”, apoi dispare singur.
+    */
+    endDate: z.coerce.date().optional(),
+    /*
       Pune `false` când se știe doar luna, nu și ziua: data rămâne folosită la
       sortare, dar se afișează „noiembrie 2026”, nu o zi anume, aleasă de noi.
     */
@@ -23,6 +28,9 @@ const evenimente = defineCollection({
     registrationLink: z.string().url().optional(),
     lang: langSchema,
     translationKey: z.string(),
+  }).refine((d) => !d.endDate || d.endDate.getTime() >= d.date.getTime(), {
+    message: '`endDate` (ultima zi) nu poate fi înainte de `date` (prima zi)',
+    path: ['endDate'],
   }),
 });
 

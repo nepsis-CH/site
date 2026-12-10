@@ -40,6 +40,7 @@ Gata! Evenimentul apare automat pe pagina **Evenimente**, la secțiunea „Urmea
 Observații:
 
 - Liniile `image`, `imageAlt`, `location` și `registrationLink` sunt opționale — dacă nu ai poză sau formular, șterge liniile respective.
+- Dacă ține mai multe zile (o vânzare, o tabără), adaugă sub `date` și ultima zi, de exemplu `endDate: 2026-09-25`. Între cele două date evenimentul apare singur la „Se Desfășoară Acum”, sus pe prima pagină și pe pagina de Evenimente.
 - Dacă vrei ca evenimentul să apară și în franceză/engleză/germană, creează încă un fișier (ex. `2026-09-20-drumetie-grindelwald.fr.md`) cu textul tradus, `lang: fr` și **același** `translationKey`. Dacă nu-l traduci, vizitatorii văd automat varianta română.
 - Un șablon gata de copiat există și în [`src/content/_templates/eveniment-nou.md`](src/content/_templates/eveniment-nou.md).
 
