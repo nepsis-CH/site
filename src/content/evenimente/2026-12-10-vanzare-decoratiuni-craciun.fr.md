@@ -31,4 +31,4 @@ Chaque pièce est unique et porte en elle la chaleur des fêtes. En choisissant 
 
 📅 **Commandes jusqu’au dimanche 20 décembre**, pour que nous puissions les envoyer à temps pour Noël. Le stock est limité, car chaque pièce est faite à la main ! Choisis vite tes modèles préférés.
 
-Merci de tout cœur ! Chaque décoration achetée montre que tu choisis d’investir dans les jeunes et que, avec nous, tu crois en un avenir meilleur.
+Merci de tout cœur !

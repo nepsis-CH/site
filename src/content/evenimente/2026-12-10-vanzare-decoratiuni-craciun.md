@@ -31,4 +31,4 @@ Fiecare piesă este unicat și poartă în ea căldura sărbătorilor. Alegând 
 
 📅 **Comenzi până duminică, 20 decembrie**, ca să le putem trimite la timp pentru Crăciun. Stocul este limitat, fiind piese lucrate manual! Alege-ți din timp modelele preferate.
 
-Vă mulțumim din suflet! Fiecare decorațiune cumpărată arată că alegi să investești în tineri și că, împreună cu noi, crezi într-un viitor mai bun.
+Vă mulțumim din suflet!

@@ -31,4 +31,4 @@ Jedes Stück ist ein Unikat und trägt die Wärme der Festtage in sich. Wenn du 
 
 📅 **Bestellungen bis Sonntag, 20. Dezember**, damit wir alles rechtzeitig vor Weihnachten verschicken können. Der Vorrat ist begrenzt, denn jedes Stück ist Handarbeit! Such dir deine Lieblingsmodelle früh genug aus.
 
-Danke von Herzen! Jedes gekaufte Stück zeigt, dass du in junge Menschen investierst und mit uns an eine bessere Zukunft glaubst.
+Danke von Herzen!
