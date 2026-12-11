@@ -32,6 +32,3 @@ Ogni pezzo è unico e porta con sé il calore delle feste. Scegliendone uno, non
 📅 **Ordini fino a domenica 20 dicembre**, così possiamo spedirle in tempo per Natale. La disponibilità è limitata, perché ogni pezzo è fatto a mano! Scegli per tempo i tuoi modelli preferiti.
 
 Grazie di cuore! Ogni decorazione acquistata dimostra che scegli di investire nei giovani e che, insieme a noi, credi in un futuro migliore.
-
-Con affetto,  
-Il team di Nepsis Svizzera

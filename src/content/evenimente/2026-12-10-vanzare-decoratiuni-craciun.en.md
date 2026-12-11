@@ -32,6 +32,3 @@ Each piece is one of a kind and carries the warmth of the season. By choosing on
 📅 **Order by Sunday 20 December**, so that we can send them in time for Christmas. Stock is limited, as every piece is made by hand! Choose your favourites early.
 
 Thank you from the bottom of our hearts! Every decoration you buy shows that you choose to invest in young people and that, together with us, you believe in a better future.
-
-With love,  
-The Nepsis Switzerland team
