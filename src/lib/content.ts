@@ -39,6 +39,16 @@ export async function getEvents(locale: Locale): Promise<CollectionEntry<'evenim
 }
 
 /**
+ * Ordinea la „Urmează”: după lună, iar în aceeași lună întâi cele cu zi
+ * anunțată, apoi cele cu `showDay: false` (ziua lor din fișier e doar de sortare).
+ */
+function cheieUrmeaza(e: CollectionEntry<'evenimente'>) {
+  const d = e.data.date;
+  // Fără zi: ultima clipă a lunii, după toate evenimentele cu zi din luna aceea.
+  return e.data.showDay ? d.getTime() : Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) - 1;
+}
+
+/**
  * Împarte evenimentele automat: cele de azi încolo la „Urmează” (crescător),
  * restul la „Trecute” (descrescător). Cele cu `endDate` care au început și nu
  * s-au încheiat stau separat, la „Se desfășoară acum”, ca o vânzare de zece zile
@@ -46,13 +56,14 @@ export async function getEvents(locale: Locale): Promise<CollectionEntry<'evenim
  */
 export function splitEvents(events: CollectionEntry<'evenimente'>[], now = new Date()) {
   const today = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()));
-  const sfarsit = (e: CollectionEntry<'evenimente'>) => (e.data.endDate ?? e.data.date).getTime();
+  // Un eveniment fără zi anunțată („decembrie”) ține până la sfârșitul lunii.
+  const sfarsit = (e: CollectionEntry<'evenimente'>) => e.data.endDate?.getTime() ?? cheieUrmeaza(e);
   const ongoing = events
     .filter((e) => e.data.endDate && e.data.date.getTime() <= today.getTime() && sfarsit(e) >= today.getTime())
     .sort((a, b) => sfarsit(a) - sfarsit(b));
   const upcoming = events
-    .filter((e) => e.data.date.getTime() >= today.getTime() && !ongoing.includes(e))
-    .sort((a, b) => a.data.date.getTime() - b.data.date.getTime());
+    .filter((e) => sfarsit(e) >= today.getTime() && !ongoing.includes(e))
+    .sort((a, b) => cheieUrmeaza(a) - cheieUrmeaza(b));
   const past = events
     .filter((e) => sfarsit(e) < today.getTime())
     .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());

@@ -1,7 +1,7 @@
 ---
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
-import EventCard from '../../components/EventCard.astro';
+import EventTile from '../../components/EventTile.astro';
 import GalleryMarquee from '../../components/GalleryMarquee.astro';
 import { langStaticPaths, localeFromParam, localePath, useTranslations } from '../../i18n';
 import { getEvents, splitEvents, getPage, getMemoriesByYear } from '../../lib/content';
@@ -16,8 +16,11 @@ const lang = localeFromParam(Astro.params.lang);
 const t = useTranslations(lang);
 
 const { ongoing, upcoming } = splitEvents(await getEvents(lang));
-// Un singur eveniment în desfășurare își poate da secțiunii numele lui.
-const titluAcum = (ongoing.length === 1 && ongoing[0]!.data.ongoingTitle) || t('activities.ongoing');
+// Primele trei: ce se desfășoară acum (cu eticheta lui), apoi ce urmează.
+const evenimenteAcasa = [
+  ...ongoing.map((event) => ({ event, badge: event.data.ongoingTitle ?? t('activities.statusOngoing') })),
+  ...upcoming.map((event) => ({ event, badge: undefined })),
+].slice(0, 3);
 
 const { Content: Despre } = await getPage('despre', lang);
 
@@ -128,35 +131,26 @@ const activitati = [
     </div>
   </section>
 
-  <!-- Ce se desfășoară chiar acum, cât timp se desfășoară -->
-  {
-    ongoing.length > 0 && (
-      <section class="mx-auto max-w-4xl px-4 pt-12 text-center sm:pt-16" aria-labelledby="in-desfasurare">
-        <h2 id="in-desfasurare" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
-          {titluAcum}
-        </h2>
-        <div class="mt-6 space-y-6 text-left">
-          {ongoing.map((event) => (
-            <EventCard event={event} lang={lang} detailed headingLevel="h3" />
-          ))}
-        </div>
-      </section>
-    )
-  }
-
-  <!-- Următorul eveniment, prezentat central -->
-  <section class="mx-auto max-w-4xl px-4 py-12 text-center sm:py-16" aria-labelledby="eveniment-evidentiat">
-    <h2 id="eveniment-evidentiat" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
-      {t('home.nextEvent')}
+  <!--
+    Evenimentele, trei pe rând: întâi ce se desfășoară acum, apoi ce urmează.
+    Lista se reface singură la fiecare construire a site-ului, după data zilei.
+  -->
+  <section class="mx-auto max-w-6xl px-4 py-12 text-center sm:py-16" aria-labelledby="evenimente-acasa">
+    <h2 id="evenimente-acasa" class="font-serif text-3xl font-bold text-brand-950 sm:text-4xl">
+      {t('home.events')}
     </h2>
     {
-      upcoming[0] && (
-        <div class="mt-6 text-left">
-          <EventCard event={upcoming[0]} lang={lang} detailed headingLevel="h3" />
+      evenimenteAcasa.length > 0 ? (
+        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          {evenimenteAcasa.map(({ event, badge }) => (
+            <EventTile event={event} lang={lang} badge={badge} />
+          ))}
         </div>
+      ) : (
+        <p class="mx-auto mt-6 max-w-prose text-stone-600">{t('home.noUpcoming')}</p>
       )
     }
-    <p class="mt-8">
+    <p class="mt-10">
       <a
         href={localePath(lang, '/evenimente/')}
         class="inline-block rounded-full bg-brand-700 px-7 py-3 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-800"
@@ -164,7 +158,6 @@ const activitati = [
         {t('home.allActivities')} →
       </a>
     </p>
-    {upcoming.length === 0 && <p class="mx-auto mt-6 max-w-prose text-stone-600">{t('home.noUpcoming')}</p>}
   </section>
 
   <!-- Activitățile noastre: trei feluri de a fi împreună -->

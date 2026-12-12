@@ -1,0 +1,104 @@
+---
+import { render, type CollectionEntry } from 'astro:content';
+import { type Locale, useTranslations, formatDate, formatDateRange, formatMonthYear, withBase } from '../i18n';
+
+/**
+ * Fișă de eveniment pentru grila de pe prima pagină (trei pe rând pe ecran
+ * lat). Arată afișul întreg, titlul, data și locul; textul complet stă într-un
+ * <details>, ca fișele să rămână la fel de înalte cât timp sunt închise.
+ * `badge` e eticheta de deasupra afișului (de pildă „Acum” la ce se desfășoară).
+ */
+interface Props {
+  event: CollectionEntry<'evenimente'>;
+  lang: Locale;
+  badge?: string;
+}
+
+const { event, lang, badge } = Astro.props;
+const t = useTranslations(lang);
+const { Content } = await render(event);
+---
+
+<article
+  id={`eveniment-${event.data.translationKey}`}
+  class="flex h-full flex-col overflow-hidden rounded-xl border border-stone-200 bg-white text-left shadow-sm"
+>
+  {
+    event.data.image && (
+      <div class="bg-stone-100">
+        {/* Afișul are titlul și data scrise pe el: îl arătăm întreg, nedecupat. */}
+        <img
+          src={withBase(event.data.image)}
+          alt={event.data.imageAlt ?? event.data.title}
+          loading="lazy"
+          class="aspect-[5/7] w-full object-contain"
+        />
+      </div>
+    )
+  }
+  <div class="flex flex-1 flex-col gap-3 p-5">
+    {
+      /* Eticheta stă sub afiș, nu peste el, ca să nu acopere textul de pe afiș. */
+      badge && (
+        <p class="inline-flex items-center gap-2 self-start rounded-full bg-brand-700 px-3 py-1 text-xs font-semibold text-white">
+          <span class="h-2 w-2 animate-pulse rounded-full bg-white motion-reduce:animate-none" aria-hidden="true" />
+          {badge !== t('activities.statusOngoing') && <span class="sr-only">{t('activities.statusOngoing')}:</span>}
+          {badge}
+        </p>
+      )
+    }
+    <h3 class="text-xl font-semibold text-brand-900">{event.data.title}</h3>
+    <p class="flex flex-col gap-1 text-sm text-stone-600">
+      <span class="inline-flex items-center gap-1.5">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4 shrink-0 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="16" rx="2" />
+          <path d="M3 9h18M8 3v4M16 3v4" />
+        </svg>
+        {event.data.endDate ? (
+          <span>{formatDateRange(event.data.date, event.data.endDate, lang)}</span>
+        ) : (
+          <time datetime={event.data.date.toISOString().slice(0, event.data.showDay ? 10 : 7)}>
+            {event.data.showDay ? formatDate(event.data.date, lang) : formatMonthYear(event.data.date, lang)}
+          </time>
+        )}
+      </span>
+      {
+        event.data.location && (
+          <span class="inline-flex items-center gap-1.5">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4 shrink-0 text-brand-600" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            {event.data.location}
+          </span>
+        )
+      }
+    </p>
+    <details class="group mt-auto pt-2">
+      <summary class="inline-flex cursor-pointer list-none items-center gap-1.5 rounded-lg border border-brand-300 px-4 py-2 text-sm font-semibold text-brand-800 transition-colors hover:bg-brand-50 [&::-webkit-details-marker]:hidden">
+        <span class="group-open:hidden">{t('memories.readMore')}</span>
+        <span class="hidden group-open:inline">{t('home.hideDetails')}</span>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" class="h-4 w-4 transition-transform group-open:rotate-180" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="m6 9 6 6 6-6" />
+        </svg>
+      </summary>
+      <div class="prose-md mt-4 text-stone-700">
+        <Content />
+      </div>
+      {
+        event.data.registrationLink && (
+          <p class="mt-4">
+            <a
+              href={event.data.registrationLink}
+              target="_blank"
+              rel="noopener"
+              class="inline-block rounded-lg bg-brand-800 px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-brand-700"
+            >
+              {t('activities.register')}
+            </a>
+          </p>
+        )
+      }
+    </details>
+  </div>
+</article>

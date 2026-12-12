@@ -8,9 +8,9 @@ lang: fr
 translationKey: colinde-2026
 ---
 
-Nepsis Suisse part chanter les chants de Noël le dimanche 20 décembre 2026 à la paroisse de Baden, puis, l’après-midi, se rend à l’exposition immersive Vincent van Gogh à Zurich.
+Nepsis Suisse ira chanter des chants de Noël le dimanche 20 décembre 2026 à la paroisse de Baden, puis, l’après-midi, se rendra à l’exposition immersive Vincent van Gogh à Zurich.
 
-Nous commencerons la journée par la Divine Liturgie à la paroisse de Baden, où Nepsis Suisse chantera les répons au pupitre et donnera un récital de chants de Noël à la fin de la Liturgie. Après le déjeuner, nous irons à Zurich voir l’exposition immersive Vincent van Gogh et le marché de Noël.
+Nous commencerons la journée par la Divine Liturgie à la paroisse de Baden, où Nepsis Suisse chantera les répons de la Liturgie et donnera un récital de chants de Noël à la fin de la Liturgie. Après le déjeuner, nous irons à Zurich voir l’exposition immersive Vincent van Gogh et le marché de Noël.
 
 **Programme de la journée :**
 
@@ -31,6 +31,6 @@ Pour l’exposition, nous faisons une réservation de groupe. Il ne reste que 43
 - Élèves et étudiants : CHF 28
 - Enfants de 5 à 16 ans : CHF 19
 
-Pensez à vous habiller chaudement pour la soirée, en plein air.
+Pensez à vous habiller chaudement : la soirée se passe en plein air.
 
 *Affiche réalisée avec l’aide de Natalia Pintea.*

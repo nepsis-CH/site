@@ -26,6 +26,8 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'home.ageRange': 'Nepsis Svizzera si rivolge ai giovani tra i 14 e i 35 anni.',
   'home.about.title': 'Chi siamo?',
   'home.nextEvent': 'Il prossimo evento',
+  'home.events': 'Eventi',
+  'home.hideDetails': 'Nascondi i dettagli',
   'home.noUpcoming':
     'Iscriviti alla newsletter oppure scrivici per essere aggiunto ai nostri gruppi WhatsApp o per seguire le nostre pagine sui social, così resti aggiornato sulle prossime attività.',
   'home.allActivities': 'Tutti gli eventi',

@@ -10,12 +10,12 @@ translationKey: colinde-2026
 
 Nepsis Schweiz singt am Sonntag, 20. Dezember 2026, Weihnachtslieder in der Pfarrei Baden und besucht am Nachmittag die immersive Ausstellung über Vincent van Gogh in Zürich.
 
-Wir beginnen den Tag mit der Göttlichen Liturgie in der Pfarrei Baden, wo Nepsis Schweiz die Antworten am Kliros singt und am Ende der Liturgie ein Weihnachtsliederkonzert gibt. Nach dem Mittagessen fahren wir nach Zürich, um die immersive Van-Gogh-Ausstellung und den Weihnachtsmarkt zu besuchen.
+Wir beginnen den Tag mit der Göttlichen Liturgie in der Pfarrei Baden, wo Nepsis Schweiz die Responsorien am Kliros singt und am Ende der Liturgie ein Weihnachtsliederkonzert gibt. Nach dem Mittagessen fahren wir nach Zürich, um die immersive Van-Gogh-Ausstellung und den Weihnachtsmarkt zu besuchen.
 
 **Programm des Tages:**
 
 - **10:00** Göttliche Liturgie – Pfarrei Baden
-- **12:00** Weihnachtslieder von Nepsis und Agape
+- **12:00** Weihnachtslieder von Nepsis und Agape (gemeinsames Essen)
 - **14:00** Abfahrt nach Zürich
 - **15:00** Immersive Van-Gogh-Ausstellung «VINCENT – Zwischen Wahn und Wunder»
 - **16:30** Weihnachtsmarkt in Zürich
@@ -31,6 +31,6 @@ Für die Ausstellung machen wir eine Gruppenreservierung. Es sind nur noch 43 Pl
 - Schüler und Studierende: CHF 28
 - Kinder von 5 bis 16 Jahren: CHF 19
 
-Bitte zieht euch warm an für den Abend im Freien.
+Bitte zieht euch für den Abend im Freien warm an.
 
 *Plakat mit der Hilfe von Natalia Pintea gestaltet.*

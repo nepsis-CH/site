@@ -34,7 +34,10 @@ const t = useTranslations(lang);
 
 const azi = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
 // Ce ține mai multe zile trece abia după ultima lor zi.
-const eTrecut = (i: IntrareCalendar) => (i.endDate ?? i.date).getTime() < azi;
+// Fără zi anunțată, intrarea ține până la sfârșitul lunii ei.
+const sfarsitLuna = (d: Date) => Date.UTC(d.getUTCFullYear(), d.getUTCMonth() + 1, 1) - 1;
+const eTrecut = (i: IntrareCalendar) =>
+  (i.endDate ? i.endDate.getTime() : i.showDay ? i.date.getTime() : sfarsitLuna(i.date)) < azi;
 const eInCurs = (i: IntrareCalendar) => Boolean(i.endDate) && i.date.getTime() <= azi && !eTrecut(i);
 
 /*

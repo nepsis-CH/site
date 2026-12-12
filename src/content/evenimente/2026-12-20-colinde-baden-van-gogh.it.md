@@ -8,7 +8,7 @@ lang: it
 translationKey: colinde-2026
 ---
 
-Domenica 20 dicembre 2026 Nepsis Svizzera va a cantare i canti di Natale nella parrocchia di Baden e nel pomeriggio visita la mostra immersiva su Vincent van Gogh a Zurigo.
+Domenica 20 dicembre 2026 Nepsis Svizzera andrà a cantare canti natalizi nella parrocchia di Baden e nel pomeriggio visiterà la mostra immersiva su Vincent van Gogh a Zurigo.
 
 Inizieremo la giornata con la Divina Liturgia nella parrocchia di Baden, dove Nepsis Svizzera canterà le risposte al leggio e terrà un recital di canti di Natale alla fine della Liturgia. Dopo il pranzo, nella seconda parte della giornata, andremo a Zurigo a vedere la mostra immersiva su Vincent van Gogh e il mercatino di Natale.
 
@@ -31,6 +31,6 @@ Per la mostra facciamo una prenotazione di gruppo. Restano solo 43 posti e il no
 - Alunni e studenti: CHF 28
 - Bambini dai 5 ai 16 anni: CHF 19
 
-Vi chiediamo di vestirvi pesante per la serata, all'aperto.
+Vi chiediamo di vestirvi pesante: la serata si svolge all'aperto.
 
 *Locandina realizzata con l'aiuto di Natalia Pintea.*

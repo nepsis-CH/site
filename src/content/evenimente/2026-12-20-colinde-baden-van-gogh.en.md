@@ -31,6 +31,6 @@ We are making a group booking for the exhibition. Only 43 places are left, and o
 - Pupils and students: CHF 28
 - Children aged 5–16: CHF 19
 
-Please dress warmly for the evening, which is outdoors.
+Please dress warmly, as the evening part of the day is outdoors.
 
 *Poster made with the help of Natalia Pintea.*
