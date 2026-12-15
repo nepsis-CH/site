@@ -56,3 +56,10 @@ Weil ein Nepsis-Kongress nicht nur Nachdenken und Lernen bedeutet, sondern auch 
 Und damit auch eine lateinische Note bleibt, dürfen wir nicht ohne ein „Ti voglio bene!“ aufhören, vielleicht die einfachste und schönste Erinnerung daran, dass wir über Grenzen, Sprachen und Entfernungen hinweg durch denselben Glauben und die Liebe zueinander verbunden sind.
 
 Jeder kehrt in sein Land und seine Gemeinschaft zurück, auch wir von Nepsis Schweiz, mit schönen Erinnerungen, lieben Menschen im Herzen und vor allem mit dem Vorsatz, nie zu vergessen, welche Werte wir mit uns tragen und weitergeben wollen.
+
+**Mehr über den Kongress (auf Rumänisch):**
+
+- [Basilica.ro über die Eröffnung des Kongresses](https://basilica.ro/congresul-nepsis-moreom-inceput-ips-iosif/)
+- [Die Rumänisch-Orthodoxe Erzdiözese von Grossbritannien und Nordirland](https://roarch.org.uk/ro/congresul-nepsis-moreom-in-lume-dar-nu-ai-lumii-tinerii-chemati-sa-marturiseasca-lumina-lui-hristos/)
+- [Die Rumänisch-Orthodoxe Diözese von Italien](https://episcopia-italiei.it/stiri/ro/aplicatie/congresul-nepsis-moreom-2026-trimisi-in-lume-tinerii-marturisitori-ai-luminii)
+- [Die Reportage von Trinitas TV über den Kongress, auf YouTube](https://www.youtube.com/watch?v=xV_iVEuX1B8)

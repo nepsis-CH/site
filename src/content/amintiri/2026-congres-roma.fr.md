@@ -56,3 +56,10 @@ Parce qu’un congrès Nepsis, ce n’est pas seulement de la réflexion et de l
 Et pour garder aussi une touche latine, impossible de finir sans un « Ti voglio bene ! », peut-être le rappel le plus simple et le plus beau que, par-delà les frontières, les langues et les distances, nous sommes unis par la même foi et par l’amour que nous nous portons les uns aux autres.
 
 Chacun rentre dans son pays et sa communauté, nous aussi, les jeunes de Nepsis Suisse, avec de beaux souvenirs, des personnes chères au cœur et surtout la ferme intention de ne jamais oublier quelles valeurs nous choisissons de porter avec nous et de transmettre.
+
+**On a aussi parlé du congrès ici (en roumain) :**
+
+- [Basilica.ro, sur l’ouverture du congrès](https://basilica.ro/congresul-nepsis-moreom-inceput-ips-iosif/)
+- [L’Archevêché orthodoxe roumain de Grande-Bretagne et d’Irlande du Nord](https://roarch.org.uk/ro/congresul-nepsis-moreom-in-lume-dar-nu-ai-lumii-tinerii-chemati-sa-marturiseasca-lumina-lui-hristos/)
+- [L’Évêché orthodoxe roumain d’Italie](https://episcopia-italiei.it/stiri/ro/aplicatie/congresul-nepsis-moreom-2026-trimisi-in-lume-tinerii-marturisitori-ai-luminii)
+- [Le reportage de Trinitas TV sur le congrès, sur YouTube](https://www.youtube.com/watch?v=xV_iVEuX1B8)

@@ -56,3 +56,10 @@ Pentru că un congres Nepsis nu înseamnă doar reflecție și învățare, ci �
 Iar pentru a păstra și o notă latină, nu putem încheia fără un „Ti voglio bene!”, poate cea mai simplă și frumoasă amintire a faptului că, dincolo de granițe, limbi și distanțe, suntem uniți prin aceeași credință și prin dragostea pe care o purtăm unii față de alții.
 
 Ne întoarcem fiecare în țara și comunitatea sa, inclusiv noi, cei din Nepsis Elveția, cu amintiri frumoase, oameni dragi în suflet și, mai ales, cu gândul să nu uităm niciodată ce valori alegem să purtăm cu noi și să dăruim mai departe.
+
+**Despre congres s-a mai scris și aici:**
+
+- [Basilica.ro, despre deschiderea congresului](https://basilica.ro/congresul-nepsis-moreom-inceput-ips-iosif/)
+- [Arhiepiscopia Ortodoxă Română a Marii Britanii și Irlandei de Nord: „În lume, dar nu ai lumii”](https://roarch.org.uk/ro/congresul-nepsis-moreom-in-lume-dar-nu-ai-lumii-tinerii-chemati-sa-marturiseasca-lumina-lui-hristos/)
+- [Episcopia Ortodoxă Română a Italiei: „Trimiși în lume, tinerii mărturisitori ai Luminii”](https://episcopia-italiei.it/stiri/ro/aplicatie/congresul-nepsis-moreom-2026-trimisi-in-lume-tinerii-marturisitori-ai-luminii)
+- [Reportajul Trinitas TV despre congres, pe YouTube](https://www.youtube.com/watch?v=xV_iVEuX1B8)

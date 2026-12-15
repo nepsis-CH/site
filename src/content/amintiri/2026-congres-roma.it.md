@@ -56,3 +56,10 @@ Poiché un congresso Nepsis non è solo riflessione e apprendimento, ma anche la
 E per mantenere anche una nota latina, non possiamo chiudere senza un «Ti voglio bene!», forse il ricordo più semplice e più bello del fatto che, al di là dei confini, delle lingue e delle distanze, siamo uniti dalla stessa fede e dall’amore che ci lega gli uni agli altri.
 
 Ognuno torna nel proprio Paese e nella propria comunità, anche noi di Nepsis Svizzera, con bei ricordi, persone care nel cuore e, soprattutto, con il proposito di non dimenticare mai quali valori scegliamo di portare con noi e di trasmettere agli altri.
+
+**Si è parlato del congresso anche qui (in romeno):**
+
+- [Basilica.ro, sull’apertura del congresso](https://basilica.ro/congresul-nepsis-moreom-inceput-ips-iosif/)
+- [L’Arcidiocesi ortodossa romena di Gran Bretagna e Irlanda del Nord](https://roarch.org.uk/ro/congresul-nepsis-moreom-in-lume-dar-nu-ai-lumii-tinerii-chemati-sa-marturiseasca-lumina-lui-hristos/)
+- [La Diocesi ortodossa romena d’Italia](https://episcopia-italiei.it/stiri/ro/aplicatie/congresul-nepsis-moreom-2026-trimisi-in-lume-tinerii-marturisitori-ai-luminii)
+- [Il servizio di Trinitas TV sul congresso, su YouTube](https://www.youtube.com/watch?v=xV_iVEuX1B8)
