@@ -27,8 +27,6 @@ images:
     alt: "Young people in front of the Nepsis fraternities’ stands"
   - src: /img/amintiri/2026-congres-roma/12.webp
     alt: "The Nepsis Switzerland team and a priest holding an icon, at our stand"
-  - src: /img/amintiri/2026-congres-roma/13.webp
-    alt: "A priest holding an icon at the Nepsis Switzerland stand"
   - src: /img/amintiri/2026-congres-roma/14.webp
     alt: "Young people at the Nepsis Switzerland stand"
   - src: /img/amintiri/2026-congres-roma/15.webp

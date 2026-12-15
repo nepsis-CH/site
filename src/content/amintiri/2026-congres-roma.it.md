@@ -27,8 +27,6 @@ images:
     alt: "Giovani davanti agli stand delle fraternità Nepsis"
   - src: /img/amintiri/2026-congres-roma/12.webp
     alt: "La squadra di Nepsis Svizzera e un sacerdote con un’icona, al nostro stand"
-  - src: /img/amintiri/2026-congres-roma/13.webp
-    alt: "Un sacerdote con un’icona allo stand di Nepsis Svizzera"
   - src: /img/amintiri/2026-congres-roma/14.webp
     alt: "Giovani allo stand di Nepsis Svizzera"
   - src: /img/amintiri/2026-congres-roma/15.webp

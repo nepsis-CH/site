@@ -27,8 +27,6 @@ images:
     alt: "Junge Menschen vor den Ständen der Nepsis-Bruderschaften"
   - src: /img/amintiri/2026-congres-roma/12.webp
     alt: "Das Team von Nepsis Schweiz und ein Priester mit einer Ikone an unserem Stand"
-  - src: /img/amintiri/2026-congres-roma/13.webp
-    alt: "Ein Priester mit einer Ikone am Stand von Nepsis Schweiz"
   - src: /img/amintiri/2026-congres-roma/14.webp
     alt: "Junge Menschen am Stand von Nepsis Schweiz"
   - src: /img/amintiri/2026-congres-roma/15.webp

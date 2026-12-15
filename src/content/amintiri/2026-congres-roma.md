@@ -27,8 +27,6 @@ images:
     alt: "Tineri în fața standurilor frățiilor Nepsis"
   - src: /img/amintiri/2026-congres-roma/12.webp
     alt: "Echipa Nepsis Elveția și un preot cu o icoană, la standul nostru"
-  - src: /img/amintiri/2026-congres-roma/13.webp
-    alt: "Un preot cu o icoană la standul Nepsis Elveția"
   - src: /img/amintiri/2026-congres-roma/14.webp
     alt: "Tineri la standul Nepsis Elveția"
   - src: /img/amintiri/2026-congres-roma/15.webp
