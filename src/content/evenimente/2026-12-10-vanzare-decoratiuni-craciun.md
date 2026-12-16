@@ -23,10 +23,14 @@ Fiecare piesă este unicat și poartă în ea căldura sărbătorilor. Alegând 
 ✨ Decorațiuni mici: **7 CHF**  
 🌟 Decorațiuni mari: **10 CHF**
 
+**Alege-ți decorațiunea după cod** (apasă pe imagine ca s-o vezi mare):
+
+<a href="/img/2026-decoratiuni-craciun-catalog-ro.webp" target="_blank" rel="noopener"><img src="/img/2026-decoratiuni-craciun-catalog-ro.webp" alt="Catalogul decorațiunilor: 25 de modele pictate manual, fiecare cu codul, numele și prețul lui, 7 sau 10 CHF." width="1490" height="2000" loading="lazy" /></a>
+
 **Cum poți comanda?**
 
 1️⃣ Scrie-ne un e-mail la <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
-2️⃣ Spune-ne ce modele vrei, ce dimensiune, câte bucăți și adresa poștală.  
+2️⃣ Spune-ne codurile decorațiunilor alese, câte bucăți vrei din fiecare și adresa poștală.  
 3️⃣ Îți confirmăm comanda și îți trimitem datele pentru plata prin transfer bancar, apoi primești decorațiunile prin poștă.
 
 📅 **Comenzi până duminică, 20 decembrie**, ca să le putem trimite la timp pentru Crăciun. Stocul este limitat, fiind piese lucrate manual! Alege-ți din timp modelele preferate.

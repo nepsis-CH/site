@@ -23,10 +23,14 @@ Jedes Stück ist ein Unikat und trägt die Wärme der Festtage in sich. Wenn du 
 ✨ Kleine Stücke: **7 CHF**  
 🌟 Grosse Stücke: **10 CHF**
 
+**Such dir deinen Schmuck nach Code aus** (klick auf das Bild, um es zu vergrössern):
+
+<a href="/img/2026-decoratiuni-craciun-catalog-de.webp" target="_blank" rel="noopener"><img src="/img/2026-decoratiuni-craciun-catalog-de.webp" alt="Katalog des Weihnachtsschmucks: 25 von Hand bemalte Modelle, jedes mit Code, Namen und Preis, 7 oder 10 CHF." width="1490" height="2000" loading="lazy" /></a>
+
 **Wie kannst du bestellen?**
 
 1️⃣ Schreib uns eine E-Mail an <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
-2️⃣ Sag uns, welche Modelle du möchtest, in welcher Grösse, wie viele Stücke, und gib uns deine Postadresse an.  
+2️⃣ Nenn uns die Codes der ausgewählten Stücke, die gewünschte Anzahl und deine Postadresse.  
 3️⃣ Wir bestätigen deine Bestellung und schicken dir die Angaben für die Zahlung per Banküberweisung. Danach bekommst du den Schmuck per Post.
 
 📅 **Bestellungen bis Sonntag, 20. Dezember**, damit wir alles rechtzeitig vor Weihnachten verschicken können. Der Vorrat ist begrenzt, denn jedes Stück ist Handarbeit! Such dir deine Lieblingsmodelle früh genug aus.

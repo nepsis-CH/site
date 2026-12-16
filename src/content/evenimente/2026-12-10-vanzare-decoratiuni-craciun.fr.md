@@ -23,10 +23,14 @@ Chaque pièce est unique et porte en elle la chaleur des fêtes. En choisissant 
 ✨ Petites décorations : **7 CHF**  
 🌟 Grandes décorations : **10 CHF**
 
+**Choisis ta décoration grâce à son code** (clique sur l’image pour l’agrandir) :
+
+<a href="/img/2026-decoratiuni-craciun-catalog-fr.webp" target="_blank" rel="noopener"><img src="/img/2026-decoratiuni-craciun-catalog-fr.webp" alt="Catalogue des décorations : 25 modèles peints à la main, chacun avec son code, son nom et son prix, 7 ou 10 CHF." width="1490" height="2000" loading="lazy" /></a>
+
 **Comment commander ?**
 
 1️⃣ Écris-nous un e-mail à <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a>.  
-2️⃣ Dis-nous quels modèles tu veux, en quelle taille, combien de pièces, et donne-nous ton adresse postale.  
+2️⃣ Donne-nous les codes des décorations choisies, le nombre de pièces pour chacune et ton adresse postale.  
 3️⃣ Nous confirmons ta commande et t’envoyons les coordonnées pour le paiement par virement bancaire, puis tu reçois les décorations par la poste.
 
 📅 **Commandes jusqu’au dimanche 20 décembre**, pour que nous puissions les envoyer à temps pour Noël. Le stock est limité, car chaque pièce est faite à la main ! Choisis vite tes modèles préférés.
