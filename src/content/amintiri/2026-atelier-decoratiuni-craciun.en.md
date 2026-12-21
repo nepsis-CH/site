@@ -26,18 +26,18 @@ lang: en
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---
 
-The Nepsis Switzerland Christmas workshop has come to an end. 🎄
+The Nepsis Switzerland Christmas workshop has come to an end.
 
 In December, our Christmas decorations came to life. Through the hands, creativity and talent of our volunteers, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian and Alexandra, simple pieces of plaster and wood became little angels, stars, snowflakes, trees, bells and baubles, painted with patience and lots of love, each one unique. That is how more than 25 unique designs came together for our Christmas fair.
 
 A heartfelt thank you to all our volunteers! Without your time, your imagination and your brushes, the fair would never have happened.
 
-Thank you as well to everyone who bought the decorations and chose to be part of the Nepsis Switzerland story through their generosity and support. 🤝 The money raised goes towards our activities, meetings and projects.
+Thank you as well to everyone who bought the decorations and chose to be part of the Nepsis Switzerland story through their generosity and support. The money raised goes towards our activities, meetings and projects.
 
-And some great news: **every single decoration has been sold**, and they are now brightening up your homes! 🎉
+And some great news: **every single decoration has been sold**, and they are now brightening up your homes!
 
-May the good Lord reward your love! We wish you a peaceful and joyful feast of the Nativity of the Lord, surrounded by your loved ones. ✨
+May the good Lord reward your love! We wish you a peaceful and joyful feast of the Nativity of the Lord, surrounded by your loved ones.
 
 Christ is born! Glorify Him!
 
-The Nepsis Switzerland team 😊
+The Nepsis Switzerland team

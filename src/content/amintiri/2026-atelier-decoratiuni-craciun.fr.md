@@ -26,18 +26,18 @@ lang: fr
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---
 
-L’atelier de Noël de Nepsis Suisse est terminé. 🎄
+L’atelier de Noël de Nepsis Suisse est terminé.
 
 En décembre, nos décorations de Noël ont pris des couleurs. De simples morceaux de plâtre et de bois, grâce aux mains, à la créativité et au talent de nos bénévoles, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian et Alexandra, sont devenus petits anges, étoiles, flocons de neige, sapins, clochettes et boules, peints avec patience et beaucoup d’amour, chacun unique. C’est ainsi que plus de 25 modèles uniques ont vu le jour pour notre marché de Noël.
 
 Un grand merci à tous nos bénévoles ! Sans votre temps, votre imagination et vos pinceaux, ce marché n’aurait pas existé.
 
-Merci aussi à toutes celles et tous ceux qui ont acheté les décorations et qui ont choisi de faire partie de l’histoire de Nepsis Suisse par leur générosité et leur soutien. 🤝 L’argent récolté servira à nos activités, nos rencontres et nos projets.
+Merci aussi à toutes celles et tous ceux qui ont acheté les décorations et qui ont choisi de faire partie de l’histoire de Nepsis Suisse par leur générosité et leur soutien. L’argent récolté servira à nos activités, nos rencontres et nos projets.
 
-Et une belle nouvelle : **toutes les décorations ont été vendues**, et elles ornent maintenant vos maisons ! 🎉
+Et une belle nouvelle : **toutes les décorations ont été vendues**, et elles ornent maintenant vos maisons !
 
-Que le Bon Dieu récompense votre amour ! Nous vous souhaitons de passer la fête de la Nativité du Seigneur dans la paix et la joie, entourés de vos proches. ✨
+Que le Bon Dieu récompense votre amour ! Nous vous souhaitons de passer la fête de la Nativité du Seigneur dans la paix et la joie, entourés de vos proches.
 
 Le Christ naît, glorifiez-Le !
 
-L’équipe de Nepsis Suisse 😊
+L’équipe de Nepsis Suisse

@@ -26,18 +26,18 @@ lang: de
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---
 
-Die Weihnachtswerkstatt von Nepsis Schweiz ist zu Ende. 🎄
+Die Weihnachtswerkstatt von Nepsis Schweiz ist zu Ende.
 
 Im Dezember hat unser Weihnachtsschmuck Farbe bekommen. Durch die Hände, die Kreativität und das Talent unserer Freiwilligen, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian und Alexandra, wurden aus einfachen Stücken Gips und Holz Engelchen, Sterne, Schneeflocken, Tannenbäume, Glöckchen und Kugeln, mit Geduld und viel Liebe bemalt, jedes ein Unikat. So sind mehr als 25 einzigartige Modelle für unseren Weihnachtsmarkt entstanden.
 
 Ein herzliches Dankeschön an alle unsere Freiwilligen! Ohne eure Zeit, eure Fantasie und eure Pinsel hätte es den Markt nicht gegeben.
 
-Danke auch allen, die den Schmuck gekauft haben und sich entschieden haben, mit ihrer Grosszügigkeit und Unterstützung Teil der Geschichte von Nepsis Schweiz zu sein. 🤝 Der Erlös fliesst in unsere Aktivitäten, Treffen und Projekte.
+Danke auch allen, die den Schmuck gekauft haben und sich entschieden haben, mit ihrer Grosszügigkeit und Unterstützung Teil der Geschichte von Nepsis Schweiz zu sein. Der Erlös fliesst in unsere Aktivitäten, Treffen und Projekte.
 
-Und eine schöne Nachricht: **Der ganze Schmuck ist verkauft** und schmückt jetzt eure Häuser! 🎉
+Und eine schöne Nachricht: **Der ganze Schmuck ist verkauft** und schmückt jetzt eure Häuser!
 
-Der liebe Gott vergelte euch eure Liebe! Wir wünschen euch ein ruhiges und frohes Fest der Geburt des Herrn im Kreis eurer Liebsten. ✨
+Der liebe Gott vergelte euch eure Liebe! Wir wünschen euch ein ruhiges und frohes Fest der Geburt des Herrn im Kreis eurer Liebsten.
 
 Christus wird geboren, verherrlicht Ihn!
 
-Das Team von Nepsis Schweiz 😊
+Das Team von Nepsis Schweiz
