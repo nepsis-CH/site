@@ -7,7 +7,7 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "Standul Nepsis Elveția la parohie: roll-up-ul cu Sfântul Ioan Casian, panoul cu decorațiunile pictate, afișul vânzării și masa cu biscuiți"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "Toate cele 25 de decorațiuni de Crăciun pictate de voluntarii Nepsis Elveția: clopoței, globuri, stele, fulgi de zăpadă, îngerași și brăduți"
+    alt: "Cele 25 de modele din catalogul târgului, pictate de voluntarii Nepsis Elveția: clopoței, globuri, stele, fulgi de zăpadă, îngerași și brăduți"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
     alt: "Înainte: figurinele albe din gips, încă nepictate"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
@@ -16,14 +16,18 @@ lang: ro
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---
 
-În decembrie, decorațiunile noastre de Crăciun au prins culoare. Figurinele din gips (îngerași, steluțe, fulgi de zăpadă, brăduți, clopoței și globuri) au plecat albe la voluntari, acasă sau la parohie, și s-au întors pictate cu răbdare și cu mult drag, fiecare un unicat. Așa s-au adunat cele 25 de modele de la târgul nostru de Crăciun.
+Atelierul Nepsis Elveția de Crăciun s-a încheiat. 🎄
 
-Mulțumim din suflet voluntarilor noștri: **Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian și Alexandra** ! Fără timpul, imaginația și pensulele voastre, târgul n-ar fi existat.
+În decembrie, decorațiunile noastre de Crăciun au prins culoare. Bucățile simple de gips și lemn au plecat albe la voluntari, acasă sau la parohie, și s-au întors îngerași, steluțe, fulgi de zăpadă, brăduți, clopoței și globuri, pictate cu răbdare și cu mult drag, fiecare un unicat. Așa s-au adunat peste 25 de modele unice pentru târgul nostru de Crăciun. 🎨
 
-Le mulțumim, de asemenea, tuturor celor care au cumpărat decorațiunile și aleg să facă parte din povestea Nepsis prin dărnicia și susținerea lor. Banii strânși merg spre activitățile, întâlnirile și proiectele Nepsis Elveția.
+Mulțumim din suflet voluntarilor noștri: **Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian și Alexandra** ! Fără mâinile, creativitatea și pensulele voastre, târgul n-ar fi existat.
 
-Și o veste frumoasă: **toate decorațiunile s-au vândut** ! 🎉
+Le mulțumim, de asemenea, tuturor celor care au cumpărat decorațiunile și au ales să facă parte din povestea Nepsis Elveția prin dărnicia și susținerea lor. 🤝 Banii strânși merg spre activitățile, întâlnirile și proiectele noastre.
 
-Fie ca fiecare decorațiune agățată în brad să vă aducă aminte de bucuria Nașterii Domnului ! 🎄
+Și o veste frumoasă: **toate decorațiunile s-au vândut**, iar acum împodobesc casele voastre ! 🎉
+
+Bunul Dumnezeu să vă răsplătească dragostea ! Vă dorim să petreceți praznicul Nașterii Domnului cu liniște și bucurie, alături de cei dragi. ✨
 
 Hristos se naște, slăviți-L !
+
+Echipa Nepsis Elveția 😊
