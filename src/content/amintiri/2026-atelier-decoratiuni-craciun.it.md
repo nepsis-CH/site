@@ -7,11 +7,21 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "Lo stand di Nepsis Svizzera in parrocchia: il roll-up con san Giovanni Cassiano, il pannello con le decorazioni dipinte, la locandina della vendita e il tavolo con i biscotti"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "I 25 modelli del catalogo del mercatino, dipinti dai volontari di Nepsis Svizzera: campanelle, palline, stelle, fiocchi di neve, angioletti e alberelli"
+    alt: "Volontari di Nepsis Svizzera dipingono le decorazioni a un tavolo pieno di pennelli e tubetti di colore"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
-    alt: "Prima: le figurine bianche in gesso, ancora da dipingere"
+    alt: "Il tavolo del laboratorio dopo la pittura, con colori, pennelli e decorazioni ad asciugare, e sullo sfondo il roll-up con san Giovanni Cassiano"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
+    alt: "Prima: le figurine bianche in gesso, ancora da dipingere"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/05.webp
     alt: "Dopo: le stesse figurine dipinte di blu, verde e oro"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/06.webp
+    alt: "Da vicino: un angioletto dorato e una campanella bianca con un cuore rosso, pronti da appendere all’albero"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/07.webp
+    alt: "Un medaglione bianco dipinto con «Nepsis CH 2026»"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/08.webp
+    alt: "I 25 modelli del catalogo del mercatino, dipinti dai volontari di Nepsis Svizzera: campanelle, palline, stelle, fiocchi di neve, angioletti e alberelli"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/09.webp
+    alt: "La locandina della vendita: «Acquista una decorazione di Natale!», dipinte a mano dai giovani di Nepsis Svizzera, piccole 7 CHF, grandi 10 CHF"
 lang: it
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---

@@ -7,11 +7,21 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "Standul Nepsis Elveția la parohie: roll-up-ul cu Sfântul Ioan Casian, panoul cu decorațiunile pictate, afișul vânzării și masa cu biscuiți"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "Cele 25 de modele din catalogul târgului, pictate de voluntarii Nepsis Elveția: clopoței, globuri, stele, fulgi de zăpadă, îngerași și brăduți"
+    alt: "Voluntari Nepsis Elveția pictând decorațiunile la o masă plină de pensule și tuburi de vopsea"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
-    alt: "Înainte: figurinele albe din gips, încă nepictate"
+    alt: "Masa atelierului după pictat, cu vopsele, pensule și decorațiuni la uscat, iar în spate roll-up-ul cu Sfântul Ioan Casian"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
+    alt: "Înainte: figurinele albe din gips, încă nepictate"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/05.webp
     alt: "După: aceleași figurine pictate în albastru, verde și auriu"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/06.webp
+    alt: "De aproape: un îngeraș auriu și un clopoțel alb cu o inimă roșie, gata de agățat în brad"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/07.webp
+    alt: "Un medalion alb pictat cu „Nepsis CH 2026”"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/08.webp
+    alt: "Cele 25 de modele din catalogul târgului, pictate de voluntarii Nepsis Elveția: clopoței, globuri, stele, fulgi de zăpadă, îngerași și brăduți"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/09.webp
+    alt: "Afișul vânzării: „Cumpără o decorațiune de Crăciun !”, pictate manual de tinerii Nepsis Elveția, mici 7 CHF, mari 10 CHF"
 lang: ro
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---

@@ -7,11 +7,21 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "Le stand de Nepsis Suisse à la paroisse : le roll-up avec saint Jean Cassien, le panneau avec les décorations peintes, l’affiche de la vente et la table de biscuits"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "Les 25 modèles du catalogue du marché, peints par les bénévoles de Nepsis Suisse : clochettes, boules, étoiles, flocons, petits anges et sapins"
+    alt: "Des bénévoles de Nepsis Suisse peignent les décorations autour d’une table pleine de pinceaux et de tubes de peinture"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
-    alt: "Avant : les figurines blanches en plâtre, pas encore peintes"
+    alt: "La table de l’atelier après la peinture, avec peintures, pinceaux et décorations qui sèchent, et au fond le roll-up avec saint Jean Cassien"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
+    alt: "Avant : les figurines blanches en plâtre, pas encore peintes"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/05.webp
     alt: "Après : les mêmes figurines peintes en bleu, vert et doré"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/06.webp
+    alt: "De près : un petit ange doré et une clochette blanche avec un cœur rouge, prêts à être accrochés au sapin"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/07.webp
+    alt: "Un médaillon blanc peint avec « Nepsis CH 2026 »"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/08.webp
+    alt: "Les 25 modèles du catalogue du marché, peints par les bénévoles de Nepsis Suisse : clochettes, boules, étoiles, flocons, petits anges et sapins"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/09.webp
+    alt: "L’affiche de la vente : « Achète une décoration de Noël ! », peintes à la main par les jeunes de Nepsis Suisse, petites 7 CHF, grandes 10 CHF"
 lang: fr
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---

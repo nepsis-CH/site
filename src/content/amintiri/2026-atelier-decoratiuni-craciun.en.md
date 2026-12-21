@@ -7,11 +7,21 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "The Nepsis Switzerland stand at the parish: the roll-up banner with Saint John Cassian, the board with the painted decorations, the sale poster and the table of biscuits"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "The 25 designs from the fair’s catalogue, painted by the Nepsis Switzerland volunteers: bells, baubles, stars, snowflakes, little angels and trees"
+    alt: "Nepsis Switzerland volunteers painting the decorations at a table full of brushes and paint tubes"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
-    alt: "Before: the white plaster figures, not yet painted"
+    alt: "The workshop table after painting, with paints, brushes and decorations drying, and the roll-up banner with Saint John Cassian at the back"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
+    alt: "Before: the white plaster figures, not yet painted"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/05.webp
     alt: "After: the same figures painted in blue, green and gold"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/06.webp
+    alt: "Close up: a golden little angel and a white bell with a red heart, ready to hang on the tree"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/07.webp
+    alt: "A white medallion painted with “Nepsis CH 2026”"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/08.webp
+    alt: "The 25 designs from the fair’s catalogue, painted by the Nepsis Switzerland volunteers: bells, baubles, stars, snowflakes, little angels and trees"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/09.webp
+    alt: "The sale poster: “Buy a Christmas decoration!”, hand-painted by the young people of Nepsis Switzerland, small 7 CHF, large 10 CHF"
 lang: en
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---

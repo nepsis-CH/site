@@ -7,11 +7,21 @@ images:
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/01.webp
     alt: "Der Stand von Nepsis Schweiz in der Pfarrei: das Roll-up mit dem heiligen Johannes Cassian, die Tafel mit dem bemalten Schmuck, das Plakat des Verkaufs und der Tisch mit Keksen"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/02.webp
-    alt: "Die 25 Modelle aus dem Katalog des Markts, bemalt von den Freiwilligen von Nepsis Schweiz: Glöckchen, Kugeln, Sterne, Schneeflocken, Engelchen und Tannenbäume"
+    alt: "Freiwillige von Nepsis Schweiz bemalen den Schmuck an einem Tisch voller Pinsel und Farbtuben"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/03.webp
-    alt: "Vorher: die weissen Gipsfiguren, noch unbemalt"
+    alt: "Der Werkstatttisch nach dem Malen, mit Farben, Pinseln und trocknendem Schmuck, im Hintergrund das Roll-up mit dem heiligen Johannes Cassian"
   - src: /img/amintiri/2026-atelier-decoratiuni-craciun/04.webp
+    alt: "Vorher: die weissen Gipsfiguren, noch unbemalt"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/05.webp
     alt: "Nachher: dieselben Figuren, bemalt in Blau, Grün und Gold"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/06.webp
+    alt: "Aus der Nähe: ein goldenes Engelchen und ein weisses Glöckchen mit rotem Herz, bereit für den Weihnachtsbaum"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/07.webp
+    alt: "Ein weisses Medaillon, bemalt mit „Nepsis CH 2026“"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/08.webp
+    alt: "Die 25 Modelle aus dem Katalog des Markts, bemalt von den Freiwilligen von Nepsis Schweiz: Glöckchen, Kugeln, Sterne, Schneeflocken, Engelchen und Tannenbäume"
+  - src: /img/amintiri/2026-atelier-decoratiuni-craciun/09.webp
+    alt: "Das Plakat des Verkaufs: „Kauf unseren Weihnachtsschmuck!“, von den jungen Menschen von Nepsis Schweiz von Hand bemalt, klein 7 CHF, gross 10 CHF"
 lang: de
 translationKey: amintire-2026-atelier-decoratiuni-craciun
 ---
