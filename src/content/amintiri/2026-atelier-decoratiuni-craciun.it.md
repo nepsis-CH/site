@@ -18,9 +18,9 @@ translationKey: amintire-2026-atelier-decoratiuni-craciun
 
 Il laboratorio di Natale di Nepsis Svizzera si è concluso. 🎄
 
-A dicembre le nostre decorazioni di Natale hanno preso colore. Semplici pezzi di gesso e di legno sono partiti bianchi verso i volontari, a casa o in parrocchia, e sono tornati come angioletti, stelline, fiocchi di neve, alberelli, campanelle e palline, dipinti con pazienza e tanto amore, ognuno un pezzo unico. Così sono nati più di 25 modelli unici per il nostro mercatino di Natale. 🎨
+A dicembre le nostre decorazioni di Natale hanno preso colore. Semplici pezzi di gesso e di legno, grazie alle mani, alla creatività e al talento dei nostri volontari, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian e Alexandra, sono diventati angioletti, stelline, fiocchi di neve, alberelli, campanelle e palline, dipinti con pazienza e tanto amore, ognuno un pezzo unico. Così sono nati più di 25 modelli unici per il nostro mercatino di Natale.
 
-Un grazie di cuore ai nostri volontari: **Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian e Alexandra**! Senza le vostre mani, la vostra creatività e i vostri pennelli, il mercatino non ci sarebbe stato.
+Un grazie di cuore a tutti i nostri volontari! Senza il vostro tempo, la vostra fantasia e i vostri pennelli, il mercatino non ci sarebbe stato.
 
 Grazie anche a tutti coloro che hanno acquistato le decorazioni e hanno scelto di far parte della storia di Nepsis Svizzera con la loro generosità e il loro sostegno. 🤝 Il ricavato andrà alle nostre attività, ai nostri incontri e ai nostri progetti.
 

@@ -18,9 +18,9 @@ translationKey: amintire-2026-atelier-decoratiuni-craciun
 
 Atelierul Nepsis Elveția de Crăciun s-a încheiat. 🎄
 
-În decembrie, decorațiunile noastre de Crăciun au prins culoare. Bucățile simple de gips și lemn au plecat albe la voluntari, acasă sau la parohie, și s-au întors îngerași, steluțe, fulgi de zăpadă, brăduți, clopoței și globuri, pictate cu răbdare și cu mult drag, fiecare un unicat. Așa s-au adunat peste 25 de modele unice pentru târgul nostru de Crăciun. 🎨
+În decembrie, decorațiunile noastre de Crăciun au prins culoare. Bucățile simple de gips și lemn, prin mâinile, creativitatea și frumusețea voluntarilor noștri, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian și Alexandra, au devenit îngerași, steluțe, fulgi de zăpadă, brăduți, clopoței și globuri, pictate cu răbdare și cu mult drag, fiecare un unicat. Așa s-au adunat peste 25 de modele unice pentru târgul nostru de Crăciun.
 
-Mulțumim din suflet voluntarilor noștri: **Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian și Alexandra** ! Fără mâinile, creativitatea și pensulele voastre, târgul n-ar fi existat.
+Mulțumim din suflet tuturor voluntarilor ! Fără timpul, imaginația și pensulele voastre, târgul n-ar fi existat.
 
 Le mulțumim, de asemenea, tuturor celor care au cumpărat decorațiunile și au ales să facă parte din povestea Nepsis Elveția prin dărnicia și susținerea lor. 🤝 Banii strânși merg spre activitățile, întâlnirile și proiectele noastre.
 

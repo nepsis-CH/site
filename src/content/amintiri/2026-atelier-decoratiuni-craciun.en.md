@@ -18,9 +18,9 @@ translationKey: amintire-2026-atelier-decoratiuni-craciun
 
 The Nepsis Switzerland Christmas workshop has come to an end. 🎄
 
-In December, our Christmas decorations came to life. Simple pieces of plaster and wood went out plain white to our volunteers, at home or at their parish, and came back as little angels, stars, snowflakes, trees, bells and baubles, painted with patience and lots of love, each one unique. That is how more than 25 unique designs came together for our Christmas fair. 🎨
+In December, our Christmas decorations came to life. Through the hands, creativity and talent of our volunteers, Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian and Alexandra, simple pieces of plaster and wood became little angels, stars, snowflakes, trees, bells and baubles, painted with patience and lots of love, each one unique. That is how more than 25 unique designs came together for our Christmas fair.
 
-A heartfelt thank you to our volunteers: **Oana, Roxana, Sânziana, Simona, Ana, Radu, Octavian and Alexandra**! Without your hands, your creativity and your brushes, the fair would never have happened.
+A heartfelt thank you to all our volunteers! Without your time, your imagination and your brushes, the fair would never have happened.
 
 Thank you as well to everyone who bought the decorations and chose to be part of the Nepsis Switzerland story through their generosity and support. 🤝 The money raised goes towards our activities, meetings and projects.
 
