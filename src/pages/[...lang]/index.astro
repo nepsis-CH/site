@@ -16,11 +16,11 @@ const lang = localeFromParam(Astro.params.lang);
 const t = useTranslations(lang);
 
 const { ongoing, upcoming } = splitEvents(await getEvents(lang));
-// Primele trei: ce se desfășoară acum (cu eticheta lui), apoi ce urmează.
+// Primele două: ce se desfășoară acum (cu eticheta lui), apoi ce urmează.
 const evenimenteAcasa = [
   ...ongoing.map((event) => ({ event, badge: event.data.ongoingTitle ?? t('activities.statusOngoing') })),
   ...upcoming.map((event) => ({ event, badge: undefined })),
-].slice(0, 3);
+].slice(0, 2);
 
 const { Content: Despre } = await getPage('despre', lang);
 
@@ -132,7 +132,7 @@ const activitati = [
   </section>
 
   <!--
-    Evenimentele, trei pe rând: întâi ce se desfășoară acum, apoi ce urmează.
+    Evenimentele, două pe rând: întâi ce se desfășoară acum, apoi ce urmează.
     Lista se reface singură la fiecare construire a site-ului, după data zilei.
   -->
   <section class="mx-auto max-w-6xl px-4 py-12 text-center sm:py-16" aria-labelledby="evenimente-acasa">
@@ -141,7 +141,7 @@ const activitati = [
     </h2>
     {
       evenimenteAcasa.length > 0 ? (
-        <div class="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div class="mx-auto mt-8 grid max-w-4xl gap-6 md:grid-cols-2">
           {evenimenteAcasa.map(({ event, badge }) => (
             <EventTile event={event} lang={lang} badge={badge} />
           ))}

@@ -1,6 +1,7 @@
 ---
 title: "Atelier de décorations de Noël"
 date: 2026-12-15
+endDate: 2026-12-20
 showDay: false
 location: "Chez toi ou à la paroisse"
 image: /img/2026-atelier-decoratiuni-craciun.webp

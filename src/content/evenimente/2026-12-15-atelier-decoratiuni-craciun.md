@@ -1,6 +1,7 @@
 ---
 title: "Atelier de decorațiuni de Crăciun"
 date: 2026-12-15
+endDate: 2026-12-20
 showDay: false
 location: "Acasă sau la parohie"
 image: /img/2026-atelier-decoratiuni-craciun.webp

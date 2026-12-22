@@ -48,7 +48,7 @@ const Heading = headingLevel;
             <path d="M3 9h18M8 3v4M16 3v4" />
           </svg>
           {/* Fără zi cunoscută arătăm doar luna: ziua din fișier e doar pentru sortare. */}
-          {event.data.endDate ? (
+          {event.data.endDate && event.data.showDay ? (
             <span>{formatDateRange(event.data.date, event.data.endDate, lang)}</span>
           ) : (
             <time datetime={event.data.date.toISOString().slice(0, event.data.showDay ? 10 : 7)}>

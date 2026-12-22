@@ -142,7 +142,7 @@ for (const i of inOrdine) {
                       </span>
                       {/* Data completă rămâne citibilă de cititoarele de ecran */}
                       <span class="sr-only">
-                        {intrare.endDate
+                        {intrare.endDate && intrare.showDay
                           ? formatDateRange(intrare.date, intrare.endDate, lang)
                           : intrare.showDay
                             ? formatDate(intrare.date, lang)

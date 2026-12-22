@@ -36,6 +36,18 @@ const { Content } = await render(event);
       </div>
     )
   }
+  {
+    /* Fără afiș, un panou în culorile Nepsis ține locul lui, ca fișele vecine să rămână la fel. */
+    !event.data.image && (
+      <div class="flex aspect-[5/7] w-full flex-col items-center justify-center gap-4 bg-brand-800 p-8 text-center text-white" aria-hidden="true">
+        <span class="font-serif text-3xl font-bold leading-tight sm:text-4xl">{event.data.title}</span>
+        <span class="h-px w-16 bg-brand-300" />
+        <span class="text-lg text-brand-100">
+          {event.data.showDay ? formatDate(event.data.date, lang) : formatMonthYear(event.data.date, lang)}
+        </span>
+      </div>
+    )
+  }
   <div class="flex flex-1 flex-col gap-3 p-5">
     {
       /* Eticheta stă sub afiș, nu peste el, ca să nu acopere textul de pe afiș. */
@@ -54,7 +66,7 @@ const { Content } = await render(event);
           <rect x="3" y="5" width="18" height="16" rx="2" />
           <path d="M3 9h18M8 3v4M16 3v4" />
         </svg>
-        {event.data.endDate ? (
+        {event.data.endDate && event.data.showDay ? (
           <span>{formatDateRange(event.data.date, event.data.endDate, lang)}</span>
         ) : (
           <time datetime={event.data.date.toISOString().slice(0, event.data.showDay ? 10 : 7)}>

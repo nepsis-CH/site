@@ -1,6 +1,7 @@
 ---
 title: "Laboratorio di decorazioni natalizie"
 date: 2026-12-15
+endDate: 2026-12-20
 showDay: false
 location: "A casa o in parrocchia"
 image: /img/2026-atelier-decoratiuni-craciun.webp
