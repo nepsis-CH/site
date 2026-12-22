@@ -12,7 +12,6 @@ const de: Partial<Record<keyof typeof ro, string>> = {
   'nav.patron': 'Schutzpatron',
   'nav.members': 'Das Team',
   'nav.psaltica': 'Byzantinischer Gesang',
-  'nav.newsletter': 'Newsletter',
   'nav.contact': 'Kontakt',
   'nav.menu': 'Menü',
   'nav.openMenu': 'Menü öffnen',
@@ -28,7 +27,7 @@ const de: Partial<Record<keyof typeof ro, string>> = {
   'home.nextEvent': 'Nächste Veranstaltung',
   'home.events': 'Veranstaltungen',
   'home.hideDetails': 'Details ausblenden',
-  'home.noUpcoming': 'Abonniere den Newsletter oder schreib uns, um in unsere WhatsApp-Gruppen aufgenommen zu werden oder unseren Social-Media-Seiten zu folgen und so über die nächsten Aktivitäten auf dem Laufenden zu bleiben.',
+  'home.noUpcoming': 'Schreib uns, um in unsere WhatsApp-Gruppen aufgenommen zu werden oder unseren Social-Media-Seiten zu folgen und so über die nächsten Aktivitäten auf dem Laufenden zu bleiben.',
   'home.allActivities': 'Alle Veranstaltungen',
   'home.seeMemories': 'Unsere Erinnerungen ansehen',
   'home.contactUs': 'Schreib uns',
@@ -43,7 +42,7 @@ const de: Partial<Record<keyof typeof ro, string>> = {
   'activities.ongoing': 'Läuft gerade',
   'activities.upcoming': 'Nächste Veranstaltung',
   'activities.past': 'Aktuelle Veranstaltungen',
-  'activities.noUpcoming': 'Zurzeit ist keine neue Veranstaltung angekündigt. Wir kommunizieren häufig über unsere internen WhatsApp-Gruppen: schreib uns, um aufgenommen zu werden, oder abonniere den Newsletter.',
+  'activities.noUpcoming': 'Zurzeit ist keine neue Veranstaltung angekündigt. Wir kommunizieren häufig über unsere internen WhatsApp-Gruppen: schreib uns, um aufgenommen zu werden.',
   'activities.permanent': 'Ständige Aktivität: Online-Unterricht in byzantinischem Gesang',
   'activities.permanentText':
     'Von Montag bis Samstag halten wir Unterricht in byzantinischem Gesang über Zoom, offen für alle jungen Menschen der Metropolie MOREOM.',
@@ -92,13 +91,6 @@ const de: Partial<Record<keyof typeof ro, string>> = {
   'psaltica.materials': 'Materialien für die Proben',
   'psaltica.testimonials': 'Zeugnisse aus dem Jahr 2020',
 
-  // Newsletter
-  'newsletter.title': 'Newsletter',
-  'newsletter.description': 'Abonniere den Newsletter von Nepsis Schweiz!',
-  'newsletter.heading': 'Abonniere den Newsletter',
-  'newsletter.text': 'Von Zeit zu Zeit versenden wir per E-Mail Neuigkeiten über die Aktivitäten von Nepsis Schweiz. Füll das untenstehende Formular aus, um sie ebenfalls zu erhalten.',
-  'newsletter.fallback': 'Falls das Formular nicht lädt, kannst du es direkt hier öffnen:',
-  'newsletter.openForm': 'Anmeldeformular öffnen',
 
   // Kontakt
   'contact.title': 'Kontakt',
@@ -116,8 +108,6 @@ const de: Partial<Record<keyof typeof ro, string>> = {
   'contact.useful.parohii': 'Liste der rumänisch-orthodoxen Pfarreien in der Schweiz',
   'contact.useful.manastire': 'Rumänisches Kloster „Schutz der Gottesmutter“ in der Schweiz',
   'contact.useful.mitropolia': 'Rumänisch-Orthodoxe Metropolie von West- und Südeuropa',
-  'contact.newsletterButton': 'Abonniere den Newsletter!',
-  'contact.newsletterLink': 'Newsletter abonnieren',
 
   // Fusszeile
   'footer.contact': 'Kontakt',

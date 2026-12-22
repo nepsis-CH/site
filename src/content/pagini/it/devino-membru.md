@@ -14,7 +14,6 @@ Dai un’occhiata alla [pagina degli eventi](/it/evenimente/) per vedere cosa ci
 ## Resta in contatto con noi
 
 - **Scrivici un’e-mail** a <a href="#" class="email-protejat" data-x="nepsis.ch" data-y="mitropolia" data-z="eu"><span class="sr-only">E-mail</span></a> e raccontaci qualcosa di te. Ti aggiungiamo ai nostri gruppi interni **WhatsApp**, dove annunciamo tutte le attività.
-- [Iscriviti alla newsletter](/it/newsletter/) per ricevere le notizie importanti per e-mail.
 - Seguici sui social; trovi i link in fondo alla pagina.
 
 ## Impegnati con noi

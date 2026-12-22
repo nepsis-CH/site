@@ -10,7 +10,6 @@ export default {
   'nav.patron': 'Ocrotitorul',
   'nav.members': 'Echipa',
   'nav.psaltica': 'Psaltică',
-  'nav.newsletter': 'Newsletter',
   'nav.contact': 'Contact',
   'nav.menu': 'Meniu',
   'nav.openMenu': 'Deschide meniul',
@@ -27,7 +26,7 @@ export default {
   'home.events': 'Evenimente',
   'home.hideDetails': 'Ascunde detaliile',
   'home.noUpcoming':
-    'Abonează-te la newsletter sau scrie-ne ca să fii adăugat pe grupurile noastre de WhatsApp sau paginile de social media, pentru a fi la curent cu următoarele activități.',
+    'Scrie-ne ca să fii adăugat pe grupurile noastre de WhatsApp sau paginile de social media, pentru a fi la curent cu următoarele activități.',
   'home.allActivities': 'Toate evenimentele',
   'home.seeMemories': 'Vezi amintirile noastre',
   'home.contactUs': 'Contactează-ne',
@@ -43,7 +42,7 @@ export default {
   'activities.upcoming': 'Următorul Eveniment',
   'activities.past': 'Evenimente Recente',
   'activities.noUpcoming':
-    'Momentan nu avem un eveniment nou anunțat. Comunicăm des pe grupurile noastre de WhatsApp — scrie-ne ca să fii adăugat(ă), sau abonează-te la newsletter.',
+    'Momentan nu avem un eveniment nou anunțat. Comunicăm des pe grupurile noastre de WhatsApp — scrie-ne ca să fii adăugat(ă).',
   'activities.permanent': 'Activitate permanentă: lecții online de muzică psaltică',
   'activities.permanentText':
     'De luni până sâmbătă ținem lecții de muzică psaltică prin Zoom, deschise tuturor tinerilor din Mitropolia MOREOM.',
@@ -91,14 +90,6 @@ export default {
   'psaltica.materials': 'Materiale pentru repetiții',
   'psaltica.testimonials': 'Mărturii din anul 2020',
 
-  // Newsletter
-  'newsletter.title': 'Newsletter',
-  'newsletter.description': 'Abonează-te la newsletter-ul Nepsis Elveția!',
-  'newsletter.heading': 'Abonează-te la newsletter',
-  'newsletter.text':
-    'Din când în când trimitem prin e-mail vești despre activitățile Nepsis Elveția. Completează formularul de mai jos ca să le primești și tu.',
-  'newsletter.fallback': 'Dacă formularul nu se încarcă, îl poți deschide direct aici:',
-  'newsletter.openForm': 'Deschide formularul de abonare',
 
   // Contact
   'contact.title': 'Contact',
@@ -117,8 +108,6 @@ export default {
   'contact.useful.parohii': 'Lista parohiilor ortodoxe românești din Elveția',
   'contact.useful.manastire': 'Mănăstirea românească „Acoperământul Maicii Domnului” din Elveția',
   'contact.useful.mitropolia': 'Mitropolia Ortodoxă Română a Europei Occidentale și Meridionale',
-  'contact.newsletterButton': 'Abonează-te la newsletter !',
-  'contact.newsletterLink': 'Abonează-te la newsletter',
 
   // Subsol
   'footer.contact': 'Contact',

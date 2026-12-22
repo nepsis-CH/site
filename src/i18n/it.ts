@@ -12,7 +12,6 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'nav.patron': 'Santo patrono',
   'nav.members': 'Il team',
   'nav.psaltica': 'Canto bizantino',
-  'nav.newsletter': 'Newsletter',
   'nav.contact': 'Contatti',
   'nav.menu': 'Menu',
   'nav.openMenu': 'Apri il menu',
@@ -29,7 +28,7 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'home.events': 'Eventi',
   'home.hideDetails': 'Nascondi i dettagli',
   'home.noUpcoming':
-    'Iscriviti alla newsletter oppure scrivici per essere aggiunto ai nostri gruppi WhatsApp o per seguire le nostre pagine sui social, così resti aggiornato sulle prossime attività.',
+    'Scrivici per essere aggiunto ai nostri gruppi WhatsApp o per seguire le nostre pagine sui social, così resti aggiornato sulle prossime attività.',
   'home.allActivities': 'Tutti gli eventi',
   'home.seeMemories': 'Guarda i nostri ricordi',
   'home.contactUs': 'Scrivici',
@@ -45,7 +44,7 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'activities.upcoming': 'Il prossimo evento',
   'activities.past': 'Eventi recenti',
   'activities.noUpcoming':
-    'Al momento non abbiamo ancora annunciato un nuovo evento. Comunichiamo spesso nei nostri gruppi WhatsApp — scrivici per essere aggiunto, oppure iscriviti alla newsletter.',
+    'Al momento non abbiamo ancora annunciato un nuovo evento. Comunichiamo spesso nei nostri gruppi WhatsApp — scrivici per essere aggiunto.',
   'activities.permanent': 'Attività permanente: lezioni online di canto bizantino',
   'activities.permanentText':
     'Dal lunedì al sabato teniamo lezioni di canto bizantino su Zoom, aperte a tutti i giovani della Metropolia MOREOM.',
@@ -93,14 +92,6 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'psaltica.materials': 'Materiali per le prove',
   'psaltica.testimonials': 'Testimonianze dell’anno 2020',
 
-  // Newsletter
-  'newsletter.title': 'Newsletter',
-  'newsletter.description': 'Iscriviti alla newsletter di Nepsis Svizzera!',
-  'newsletter.heading': 'Iscriviti alla newsletter',
-  'newsletter.text':
-    'Di tanto in tanto inviamo per e-mail notizie sulle attività di Nepsis Svizzera. Compila il modulo qui sotto per riceverle anche tu.',
-  'newsletter.fallback': 'Se il modulo non si carica, lo puoi aprire direttamente qui:',
-  'newsletter.openForm': 'Apri il modulo di iscrizione',
 
   // Contatti
   'contact.title': 'Contatti',
@@ -119,8 +110,6 @@ const it: Partial<Record<keyof typeof ro, string>> = {
   'contact.useful.parohii': 'Elenco delle parrocchie ortodosse romene della Svizzera',
   'contact.useful.manastire': 'Monastero romeno « Protezione della Madre di Dio » in Svizzera',
   'contact.useful.mitropolia': 'Metropolia Ortodossa Romena dell’Europa Occidentale e Meridionale',
-  'contact.newsletterButton': 'Iscriviti alla newsletter!',
-  'contact.newsletterLink': 'Iscriviti alla newsletter',
 
   // Piè di pagina
   'footer.contact': 'Contatti',

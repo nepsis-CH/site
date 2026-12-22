@@ -12,7 +12,6 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'nav.patron': 'Patron Saint',
   'nav.members': 'The team',
   'nav.psaltica': 'Byzantine Chant',
-  'nav.newsletter': 'Newsletter',
   'nav.contact': 'Contact',
   'nav.menu': 'Menu',
   'nav.openMenu': 'Open menu',
@@ -29,7 +28,7 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'home.events': 'Events',
   'home.hideDetails': 'Hide details',
   'home.noUpcoming':
-    'Subscribe to the newsletter or write to us to be added to our WhatsApp groups or social media pages, so you stay up to date with our upcoming activities.',
+    'Write to us to be added to our WhatsApp groups or social media pages, so you stay up to date with our upcoming activities.',
   'home.allActivities': 'All events',
   'home.seeMemories': 'See our memories',
   'home.contactUs': 'Contact us',
@@ -45,7 +44,7 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'activities.upcoming': 'Next Event',
   'activities.past': 'Recent Events',
   'activities.noUpcoming':
-    'No new event is announced at the moment. We communicate often on our WhatsApp groups — write to us to be added, or subscribe to the newsletter.',
+    'No new event is announced at the moment. We communicate often on our WhatsApp groups — write to us to be added.',
   'activities.permanent': 'Ongoing activity: online Byzantine chant lessons',
   'activities.permanentText':
     'From Monday to Saturday we hold Byzantine chant lessons on Zoom, open to all young people of the MOREOM Metropolis.',
@@ -94,14 +93,6 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'psaltica.materials': 'Rehearsal materials',
   'psaltica.testimonials': 'Testimonies from 2020',
 
-  // Newsletter
-  'newsletter.title': 'Newsletter',
-  'newsletter.description': 'Subscribe to the Nepsis Switzerland newsletter!',
-  'newsletter.heading': 'Subscribe to the newsletter',
-  'newsletter.text':
-    'From time to time we send out news about Nepsis Switzerland activities by e-mail. Fill in the form below to receive it too.',
-  'newsletter.fallback': 'If the form does not load, you can open it directly here:',
-  'newsletter.openForm': 'Open the subscription form',
 
   // Contact
   'contact.title': 'Contact',
@@ -120,8 +111,6 @@ const en: Partial<Record<keyof typeof ro, string>> = {
   'contact.useful.parohii': 'List of Romanian Orthodox parishes in Switzerland',
   'contact.useful.manastire': 'Romanian monastery “Protection of the Mother of God” in Switzerland',
   'contact.useful.mitropolia': 'Romanian Orthodox Metropolis of Western and Southern Europe',
-  'contact.newsletterButton': 'Subscribe to the newsletter!',
-  'contact.newsletterLink': 'Subscribe to the newsletter',
 
   // Footer
   'footer.contact': 'Contact',

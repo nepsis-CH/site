@@ -12,7 +12,6 @@ const fr: Partial<Record<keyof typeof ro, string>> = {
   'nav.patron': 'Saint protecteur',
   'nav.members': 'L’équipe',
   'nav.psaltica': 'Chant byzantin',
-  'nav.newsletter': 'Newsletter',
   'nav.contact': 'Contact',
   'nav.menu': 'Menu',
   'nav.openMenu': 'Ouvrir le menu',
@@ -28,7 +27,7 @@ const fr: Partial<Record<keyof typeof ro, string>> = {
   'home.nextEvent': 'Prochain Événement',
   'home.events': 'Événements',
   'home.hideDetails': 'Masquer les détails',
-  'home.noUpcoming': 'Abonne-toi à la newsletter ou écris-nous pour être ajouté(e) à nos groupes WhatsApp ou à nos pages de réseaux sociaux, et rester au courant des prochaines activités.',
+  'home.noUpcoming': 'Écris-nous pour être ajouté(e) à nos groupes WhatsApp ou à nos pages de réseaux sociaux, et rester au courant des prochaines activités.',
   'home.allActivities': 'Tous les événements',
   'home.seeMemories': 'Voir nos souvenirs',
   'home.contactUs': 'Contacte-nous',
@@ -43,7 +42,7 @@ const fr: Partial<Record<keyof typeof ro, string>> = {
   'activities.ongoing': 'En Ce Moment',
   'activities.upcoming': 'Prochain Événement',
   'activities.past': 'Événements Récents',
-  'activities.noUpcoming': 'Aucun nouvel événement n’est annoncé pour le moment. Nous communiquons souvent sur nos groupes internes WhatsApp : écris-nous pour y être ajouté(e), ou abonne-toi à la newsletter.',
+  'activities.noUpcoming': 'Aucun nouvel événement n’est annoncé pour le moment. Nous communiquons souvent sur nos groupes internes WhatsApp : écris-nous pour y être ajouté(e).',
   'activities.permanent': 'Activité permanente : cours de chant byzantin en ligne',
   'activities.permanentText':
     'Du lundi au samedi, nous donnons des cours de chant byzantin sur Zoom, ouverts à tous les jeunes de la Métropole MOREOM.',
@@ -92,13 +91,6 @@ const fr: Partial<Record<keyof typeof ro, string>> = {
   'psaltica.materials': 'Supports pour les répétitions',
   'psaltica.testimonials': 'Témoignages de l’année 2020',
 
-  // Newsletter
-  'newsletter.title': 'Newsletter',
-  'newsletter.description': 'Abonne-toi à la newsletter de Nepsis Suisse !',
-  'newsletter.heading': 'Abonne-toi à la newsletter',
-  'newsletter.text': 'De temps en temps, nous envoyons par e-mail des nouvelles des activités de Nepsis Suisse. Remplis le formulaire ci-dessous pour les recevoir toi aussi.',
-  'newsletter.fallback': 'Si le formulaire ne se charge pas, tu peux l’ouvrir directement ici :',
-  'newsletter.openForm': 'Ouvrir le formulaire d’abonnement',
 
   // Contact
   'contact.title': 'Contact',
@@ -116,8 +108,6 @@ const fr: Partial<Record<keyof typeof ro, string>> = {
   'contact.useful.parohii': 'Liste des paroisses orthodoxes roumaines de Suisse',
   'contact.useful.manastire': 'Monastère roumain « Protection de la Mère de Dieu » en Suisse',
   'contact.useful.mitropolia': 'Métropole Orthodoxe Roumaine d’Europe Occidentale et Méridionale',
-  'contact.newsletterButton': 'Abonne-toi à la newsletter !',
-  'contact.newsletterLink': 'S’abonner à la newsletter',
 
   // Pied de page
   'footer.contact': 'Contact',
