@@ -1,5 +1,5 @@
 ---
-title: "Chants et culture : Baden et Van Gogh à Zurich"
+title: "Chants et Culture"
 date: 2026-12-20
 location: "Paroisse de Baden (Turgi) et Zurich"
 image: /img/2026-colinde-baden-van-gogh.webp

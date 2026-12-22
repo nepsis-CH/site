@@ -1,5 +1,5 @@
 ---
-title: "Chants et Culture : Baden et Van Gogh à Zurich"
+title: "Chants et Culture"
 year: 2026
 date: 2026-12-20
 images:

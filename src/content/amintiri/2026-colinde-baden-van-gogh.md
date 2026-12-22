@@ -1,5 +1,5 @@
 ---
-title: "Colinde și Cultură: Baden și Van Gogh la Zürich"
+title: "Colinde și Cultură"
 year: 2026
 date: 2026-12-20
 images:

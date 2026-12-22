@@ -1,5 +1,5 @@
 ---
-title: "Carols and Culture: Baden and Van Gogh in Zurich"
+title: "Carols and Culture"
 year: 2026
 date: 2026-12-20
 images:

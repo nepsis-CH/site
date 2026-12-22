@@ -1,5 +1,5 @@
 ---
-title: "Canti e Cultura: Baden e Van Gogh a Zurigo"
+title: "Canti e Cultura"
 year: 2026
 date: 2026-12-20
 images:

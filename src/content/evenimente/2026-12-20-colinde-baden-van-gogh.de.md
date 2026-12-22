@@ -1,5 +1,5 @@
 ---
-title: "Weihnachtslieder und Kultur: Baden und Van Gogh in Zürich"
+title: "Weihnachtslieder und Kultur"
 date: 2026-12-20
 location: "Pfarrei Baden (Turgi) und Zürich"
 image: /img/2026-colinde-baden-van-gogh.webp

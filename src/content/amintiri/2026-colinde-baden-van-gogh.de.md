@@ -1,5 +1,5 @@
 ---
-title: "Weihnachtslieder und Kultur: Baden und Van Gogh in Zürich"
+title: "Weihnachtslieder und Kultur"
 year: 2026
 date: 2026-12-20
 images:

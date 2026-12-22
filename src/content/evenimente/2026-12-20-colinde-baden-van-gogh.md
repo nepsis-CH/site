@@ -1,5 +1,5 @@
 ---
-title: "Colinde și cultură: Baden și Van Gogh la Zürich"
+title: "Colinde și Cultură"
 date: 2026-12-20
 location: "Parohia Baden (Turgi) și Zürich"
 image: /img/2026-colinde-baden-van-gogh.webp

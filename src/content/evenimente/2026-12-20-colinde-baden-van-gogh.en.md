@@ -1,5 +1,5 @@
 ---
-title: "Carols and culture: Baden and Van Gogh in Zurich"
+title: "Carols and Culture"
 date: 2026-12-20
 location: "Baden parish (Turgi) and Zurich"
 image: /img/2026-colinde-baden-van-gogh.webp
