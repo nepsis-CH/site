@@ -23,7 +23,7 @@ export default {
   'home.ageRange': 'Nepsis Elveția se adresează tinerilor între 14 și 35 de ani.',
   'home.about.title': 'Cine suntem ?',
   'home.nextEvent': 'Următorul Eveniment',
-  'home.events': 'Evenimente',
+  'home.events': 'Următoarele Evenimente',
   'home.hideDetails': 'Ascunde detaliile',
   'home.noUpcoming':
     'Scrie-ne ca să fii adăugat pe grupurile noastre de WhatsApp sau paginile de social media, pentru a fi la curent cu următoarele activități.',
